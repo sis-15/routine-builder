@@ -3,9 +3,9 @@
     "id": "vt-101",
     "apparatus": "vt",
     "number": 101,
-    "description": "Hdspr. fwd. and salto fwd. t. w. 1/2 t. (or Cuervo t.)",
+    "description": "Hdspr. fwd. and salto fwd. t. w. 1/1 t. (Cuervo t. w. ½ t.).",
     "letter": null,
-    "dv": 2.4,
+    "dv": 3.2,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -15,33 +15,9 @@
     "id": "vt-102",
     "apparatus": "vt",
     "number": 102,
-    "description": "Hdspr. fwd. and salto fwd. t.w. 1/1 t.",
+    "description": "Hdspr. fwd. and salto fwd. t. w. 3/2 t. (Cuervo t. w. 1/1 t.).",
     "letter": null,
-    "dv": 2.8,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-107",
-    "apparatus": "vt",
-    "number": 107,
-    "description": "Hdspr. fwd. and salto fwd. p.w. 1/2t. (Cuervo p.).",
-    "letter": null,
-    "dv": 2.8,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-108",
-    "apparatus": "vt",
-    "number": 108,
-    "description": "Hdspr. fwd. and salto fwd. p.w.1/1t.",
-    "letter": null,
-    "dv": 3.2,
+    "dv": 3.6,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -51,19 +27,19 @@
     "id": "vt-103",
     "apparatus": "vt",
     "number": 103,
-    "description": "Hdspr. fwd. and salto fwd. t. W. 3/2 t.",
+    "description": "Hdspr. fwd. and salto fwd. t. w. 2/1 t. (or Cuervo t. w. 3/2 t.).",
     "letter": null,
-    "dv": 3.2,
+    "dv": 4,
     "elementGroup": null,
     "tags": [
       "salto_vault"
     ]
   },
   {
-    "id": "vt-109",
+    "id": "vt-107",
     "apparatus": "vt",
-    "number": 109,
-    "description": "Hdspr. fwd. and salto fwd. p.w. 3/2t.",
+    "number": 107,
+    "description": "Hdspr. fwd. and salto fwd. p. w. 1/1 t. (Cuervo p. w. ½ t.).",
     "letter": null,
     "dv": 3.6,
     "elementGroup": null,
@@ -72,48 +48,12 @@
     ]
   },
   {
-    "id": "vt-115",
+    "id": "vt-108",
     "apparatus": "vt",
-    "number": 115,
-    "description": "Hdspr. fwd. and salto fwd. str. W. 3/2t.",
+    "number": 108,
+    "description": "Hdspr. fwd. and salto fwd. p. w. 3/2 t. (Cuervo p. w. 1/1 t.).",
     "letter": null,
-    "dv": 4.4,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-104",
-    "apparatus": "vt",
-    "number": 104,
-    "description": "Hdspr. fwd. and salto fwd. t.w. 2/1t.",
-    "letter": null,
-    "dv": 3.6,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-117",
-    "apparatus": "vt",
-    "number": 117,
-    "description": "Handspring fwd. and salto fwd. str. W. 5/2 t.",
-    "letter": null,
-    "dv": 5.2,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-118",
-    "apparatus": "vt",
-    "number": 118,
-    "description": "Handspring fwd. and salto fwd. str. W. 3/1t.",
-    "letter": null,
-    "dv": 5.6,
+    "dv": 4,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -123,9 +63,9 @@
     "id": "vt-113",
     "apparatus": "vt",
     "number": 113,
-    "description": "Hdspr. fwd. and salto fwd. str. W. 1/2 t.",
+    "description": "Hdspr. fwd. and salto fwd. str. w. 1/1 t. (Cuervo str. ½ t.).",
     "letter": null,
-    "dv": 3.6,
+    "dv": 4.4,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -135,9 +75,21 @@
     "id": "vt-114",
     "apparatus": "vt",
     "number": 114,
-    "description": "Hdspr. fwd. and salto fwd.: str. w.1/1t.",
+    "description": "Hdspr. fwd. and salto fwd. str. w. 3/2 t. (Cuervo str. w. 1/1 t.).",
     "letter": null,
-    "dv": 4,
+    "dv": 4.8,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-115",
+    "apparatus": "vt",
+    "number": 115,
+    "description": "Hdspr. fwd. and salto fwd. str. w. 2/1 t. (Cuervo str. 3/2 t.).",
+    "letter": null,
+    "dv": 5.2,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -147,45 +99,21 @@
     "id": "vt-116",
     "apparatus": "vt",
     "number": 116,
-    "description": "Hdspr. fwd. and salto fwd. str. W. 2/1t.",
+    "description": "Handspring fwd. and salto fwd. str. w. 5/2 t.",
     "letter": null,
-    "dv": 4.8,
+    "dv": 5.6,
     "elementGroup": null,
     "tags": [
       "salto_vault"
     ]
   },
   {
-    "id": "vt-122",
+    "id": "vt-117",
     "apparatus": "vt",
-    "number": 122,
-    "description": "Tsukahara t. with 5/2 t",
+    "number": 117,
+    "description": "Handspring fwd. and salto fwd. str. w. 3/1 t.",
     "letter": null,
-    "dv": 3.6,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-120",
-    "apparatus": "vt",
-    "number": 120,
-    "description": "Tsukahara t. w.3/2 t.or Kasamatsu t. 1/2t",
-    "letter": null,
-    "dv": 2.8,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-121",
-    "apparatus": "vt",
-    "number": 121,
-    "description": "Tsukahara t. with 2/1t.",
-    "letter": null,
-    "dv": 3.2,
+    "dv": 6,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -195,9 +123,21 @@
     "id": "vt-119",
     "apparatus": "vt",
     "number": 119,
-    "description": "Hdspr. SW. w. 1/4 t. a. salto fwd. t. w. 1/2 t. or Tsuk. t. W. 1/1t.",
+    "description": "Tsukahara t. w. 3/2 t.or Kasamatsu t. ½ t",
     "letter": null,
-    "dv": 2.4,
+    "dv": 3.2,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-120",
+    "apparatus": "vt",
+    "number": 120,
+    "description": "Tsukahara t. with 2/1 t.",
+    "letter": null,
+    "dv": 3.6,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -207,9 +147,9 @@
     "id": "vt-125",
     "apparatus": "vt",
     "number": 125,
-    "description": "Tsukahara str. W. 1/1t. or Kasamatsu str.",
+    "description": "Kasamatsu str. with ½ t. or Tsukahara str. w. 3/2 t.",
     "letter": null,
-    "dv": 3.6,
+    "dv": 4.4,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -219,45 +159,9 @@
     "id": "vt-126",
     "apparatus": "vt",
     "number": 126,
-    "description": "Kasamatsustr. with 1/2 t. or Tsukahara str.w.3/2t.",
+    "description": "Kasamatsu str. w. 1/1 t. or Tsukahara str. w. 2/1 t.",
     "letter": null,
-    "dv": 4,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-126-2",
-    "apparatus": "vt",
-    "number": 126,
-    "description": "Kasamatsustr. with 1/2 t. or Tsukahara str.w.3/2t.",
-    "letter": null,
-    "dv": 4,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-127",
-    "apparatus": "vt",
-    "number": 127,
-    "description": "Kasamatsu str. W. 1/1t. or Tsukahara str. W. 2/1t",
-    "letter": null,
-    "dv": 4.4,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-133",
-    "apparatus": "vt",
-    "number": 133,
-    "description": "Kasamatsu str. with 5/2 t. or Tsukahara str. with 134.",
-    "letter": null,
-    "dv": 5.6,
+    "dv": 4.8,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -269,7 +173,7 @@
     "number": 131,
     "description": "Kasamatsu str. with 3/2 t.",
     "letter": null,
-    "dv": 4.8,
+    "dv": 5.2,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -279,9 +183,21 @@
     "id": "vt-132",
     "apparatus": "vt",
     "number": 132,
-    "description": "Kasamatsu str. with 2/1t.",
+    "description": "Kasamatsu str. with 2/1 t.",
     "letter": null,
-    "dv": 5.2,
+    "dv": 5.6,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-133",
+    "apparatus": "vt",
+    "number": 133,
+    "description": "Kasamatsu str. with 5/2 t. or Tsukahara st. with 7/2 t.",
+    "letter": null,
+    "dv": 6,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -293,7 +209,7 @@
     "number": 201,
     "description": "Forward handspring.",
     "letter": null,
-    "dv": 1.4,
+    "dv": 1.6,
     "elementGroup": null,
     "tags": []
   },
@@ -301,19 +217,9 @@
     "id": "vt-202",
     "apparatus": "vt",
     "number": 202,
-    "description": "Forward handspring with 1/2 t.",
+    "description": "Forward handspring with ½ t.",
     "letter": null,
-    "dv": 1.2,
-    "elementGroup": null,
-    "tags": []
-  },
-  {
-    "id": "vt-202-2",
-    "apparatus": "vt",
-    "number": 202,
-    "description": "Forward handspring with 1/2 t.",
-    "letter": null,
-    "dv": 1.4,
+    "dv": 1.8,
     "elementGroup": null,
     "tags": []
   },
@@ -321,9 +227,9 @@
     "id": "vt-203",
     "apparatus": "vt",
     "number": 203,
-    "description": "Forward handspring with 1/1t.",
+    "description": "Forward handspring with 1/1 t.",
     "letter": null,
-    "dv": 1.6,
+    "dv": 2,
     "elementGroup": null,
     "tags": []
   },
@@ -333,7 +239,7 @@
     "number": 204,
     "description": "Forward handspring with 3/2 t.",
     "letter": null,
-    "dv": 1.8,
+    "dv": 2.2,
     "elementGroup": null,
     "tags": []
   },
@@ -341,9 +247,9 @@
     "id": "vt-205",
     "apparatus": "vt",
     "number": 205,
-    "description": "Forward handspring with 2/1t.",
+    "description": "Forward handspring with 2/1 t.",
     "letter": null,
-    "dv": 2,
+    "dv": 2.4,
     "elementGroup": null,
     "tags": []
   },
@@ -353,7 +259,7 @@
     "number": 206,
     "description": "Forward handspring with 5/2 t.",
     "letter": null,
-    "dv": 2.2,
+    "dv": 2.6,
     "elementGroup": null,
     "tags": []
   },
@@ -361,9 +267,21 @@
     "id": "vt-207",
     "apparatus": "vt",
     "number": 207,
-    "description": "Handspring fwd. and salto fwd. tucked.",
+    "description": "Handspring fwd. and salto fwd. t.",
     "letter": null,
-    "dv": 2,
+    "dv": 2.4,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-208",
+    "apparatus": "vt",
+    "number": 208,
+    "description": "Hdspr. fwd. and salto fwd. t. w. ½ t. (or Cuervo t.).",
+    "letter": null,
+    "dv": 2.8,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -375,7 +293,19 @@
     "number": 213,
     "description": "Handspring fwd. and salto fwd. piked.",
     "letter": null,
-    "dv": 2.4,
+    "dv": 2.8,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-214",
+    "apparatus": "vt",
+    "number": 214,
+    "description": "Hdspr. fwd. and salto fwd. p. w. ½ t. (Cuervo p.).",
+    "letter": null,
+    "dv": 3.2,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -387,31 +317,19 @@
     "number": 219,
     "description": "Handspring fwd. and salto fwd. str.",
     "letter": null,
-    "dv": 3.2,
+    "dv": 3.6,
     "elementGroup": null,
     "tags": [
       "salto_vault"
     ]
   },
   {
-    "id": "vt-226",
+    "id": "vt-220",
     "apparatus": "vt",
-    "number": 226,
-    "description": "Roche with 1/2 turn.",
+    "number": 220,
+    "description": "Hdspr. fwd. and salto fwd. str. w. ½ t. (Cuervo str.).",
     "letter": null,
-    "dv": 5.2,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-228",
-    "apparatus": "vt",
-    "number": 228,
-    "description": "Handspring fwd. and salto fwd. t. w. 1/2 t. and salto bwd. t.",
-    "letter": null,
-    "dv": 5.2,
+    "dv": 4,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -423,7 +341,31 @@
     "number": 225,
     "description": "Handspring fwd. and dbl. salto fwd. t.",
     "letter": null,
-    "dv": 4.8,
+    "dv": 5.2,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-226",
+    "apparatus": "vt",
+    "number": 226,
+    "description": "Roche with ½ turn.",
+    "letter": null,
+    "dv": 5.6,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-228",
+    "apparatus": "vt",
+    "number": 228,
+    "description": "Handspring fwd. and salto fwd. t. w. ½ t. and salto bwd. t.",
+    "letter": null,
+    "dv": 5.6,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -435,7 +377,7 @@
     "number": 231,
     "description": "Handspring fwd. and dbl. salto fwd. piked.",
     "letter": null,
-    "dv": 5.2,
+    "dv": 5.6,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -447,7 +389,7 @@
     "number": 232,
     "description": "Dragulescu piked.",
     "letter": null,
-    "dv": 5.6,
+    "dv": 6,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -457,9 +399,9 @@
     "id": "vt-301",
     "apparatus": "vt",
     "number": 301,
-    "description": "Handspring SW. with 1/4 t.",
+    "description": "Handspring sw. with ¼ t.",
     "letter": null,
-    "dv": 1.2,
+    "dv": 1.6,
     "elementGroup": null,
     "tags": []
   },
@@ -467,9 +409,9 @@
     "id": "vt-302",
     "apparatus": "vt",
     "number": 302,
-    "description": "Handspring SW. with 3/4t.",
+    "description": "Handspring sw. with 3/4 t.",
     "letter": null,
-    "dv": 1.4,
+    "dv": 1.8,
     "elementGroup": null,
     "tags": []
   },
@@ -477,9 +419,9 @@
     "id": "vt-303",
     "apparatus": "vt",
     "number": 303,
-    "description": "Handspring SW. with 5/4 t.",
+    "description": "Handspring sw. with 5/4 t.",
     "letter": null,
-    "dv": 1.6,
+    "dv": 2,
     "elementGroup": null,
     "tags": []
   },
@@ -487,9 +429,9 @@
     "id": "vt-307",
     "apparatus": "vt",
     "number": 307,
-    "description": "Handspring SW. w. 1/4 t. a. salto bwd. t.",
+    "description": "Handspring sw. w. ¼ t. a. salto bwd. t.",
     "letter": null,
-    "dv": 1.8,
+    "dv": 2.2,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -501,7 +443,7 @@
     "number": 308,
     "description": "Tsukahara piked.",
     "letter": null,
-    "dv": 2,
+    "dv": 2.4,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -511,9 +453,21 @@
     "id": "vt-309",
     "apparatus": "vt",
     "number": 309,
-    "description": "Tsukahara t. with 1/2 t.",
+    "description": "Tsukahara t. with ½ t.",
     "letter": null,
-    "dv": 2,
+    "dv": 2.4,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-310",
+    "apparatus": "vt",
+    "number": 310,
+    "description": "Hdspr. sw. w. ¼ t. a. salto fwd. t. w. ½ t. or Tsuk. t. w. 1/1 t.",
+    "letter": null,
+    "dv": 2.8,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -525,7 +479,7 @@
     "number": 313,
     "description": "Tsukahara straight.",
     "letter": null,
-    "dv": 2.8,
+    "dv": 3.2,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -535,9 +489,21 @@
     "id": "vt-314",
     "apparatus": "vt",
     "number": 314,
-    "description": "Tsukahara str. with 1/2t.",
+    "description": "Tsukahara str. with ½ t.",
     "letter": null,
-    "dv": 3.2,
+    "dv": 3.6,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-315",
+    "apparatus": "vt",
+    "number": 315,
+    "description": "Tsukahara str. w. 1/1 t. or Kasamatsu str.",
+    "letter": null,
+    "dv": 4,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -547,9 +513,9 @@
     "id": "vt-319",
     "apparatus": "vt",
     "number": 319,
-    "description": "Tsukahara with salto bwd.t.",
+    "description": "Tsukahara with salto bwd. t.",
     "letter": null,
-    "dv": 4.8,
+    "dv": 5.2,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -561,7 +527,7 @@
     "number": 320,
     "description": "Tsukahara with salto bwd. piked.",
     "letter": null,
-    "dv": 5.2,
+    "dv": 5.6,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -573,7 +539,7 @@
     "number": 321,
     "description": "Double Tsukahara with 1/1 twist.",
     "letter": null,
-    "dv": 5.6,
+    "dv": 6,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -583,69 +549,39 @@
     "id": "vt-401",
     "apparatus": "vt",
     "number": 401,
-    "description": "Yurchenko t. with 1/1 t.",
+    "description": "Round off, handspring bwd.",
     "letter": null,
-    "dv": 2.4,
+    "dv": 1.6,
     "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
+    "tags": []
   },
   {
     "id": "vt-402",
     "apparatus": "vt",
     "number": 402,
-    "description": "Yurchenko t. with 3/2 t. 403. Yurchenko t. with 2/1",
+    "description": "Round off, handspring bwd. with ½ turn.",
     "letter": null,
-    "dv": 2.8,
+    "dv": 1.8,
     "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
+    "tags": []
   },
   {
-    "id": "vt-404",
+    "id": "vt-403",
     "apparatus": "vt",
-    "number": 404,
-    "description": "Yurchenko straight with 1/1t.",
+    "number": 403,
+    "description": "Round off, handspring bwd. with 1/1 turn.",
     "letter": null,
-    "dv": 3.6,
+    "dv": 2,
     "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-405",
-    "apparatus": "vt",
-    "number": 405,
-    "description": "Yurchenko straight with 3/2 t.",
-    "letter": null,
-    "dv": 4,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-406",
-    "apparatus": "vt",
-    "number": 406,
-    "description": "Yurchenko straight with 2/1t.",
-    "letter": null,
-    "dv": 4.4,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
+    "tags": []
   },
   {
     "id": "vt-407",
     "apparatus": "vt",
     "number": 407,
-    "description": "Yurchenko straight with 5/2 t.",
+    "description": "Round off, hdspr. bwd. and salto bwd. t.",
     "letter": null,
-    "dv": 4.8,
+    "dv": 2.2,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -655,9 +591,9 @@
     "id": "vt-408",
     "apparatus": "vt",
     "number": 408,
-    "description": "Yurchenko Straight 3/1t.",
+    "description": "Yurchenko t. with ½ t.",
     "letter": null,
-    "dv": 5.2,
+    "dv": 2.4,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -667,9 +603,33 @@
     "id": "vt-409",
     "apparatus": "vt",
     "number": 409,
-    "description": "Yurchenko Straight 7/2t.",
+    "description": "Yurchenko t. with 1/1 t.",
     "letter": null,
-    "dv": 5.6,
+    "dv": 2.8,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-410",
+    "apparatus": "vt",
+    "number": 410,
+    "description": "Yurchenko t. with 3/2 t.",
+    "letter": null,
+    "dv": 3.2,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-411",
+    "apparatus": "vt",
+    "number": 411,
+    "description": "Yurchenko t. with 2/1 t.",
+    "letter": null,
+    "dv": 3.6,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -679,9 +639,9 @@
     "id": "vt-413",
     "apparatus": "vt",
     "number": 413,
-    "description": "Round off, 1/2t. and hdspr. fwd. and salto fwd.",
+    "description": "Yurchenko piked.",
     "letter": null,
-    "dv": 2.6,
+    "dv": 2.4,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -691,33 +651,9 @@
     "id": "vt-414",
     "apparatus": "vt",
     "number": 414,
-    "description": "Round off, 1/2 t. and hdspr. fwd. and salto fwd.",
+    "description": "Yurchenko straight.",
     "letter": null,
-    "dv": 3,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-416",
-    "apparatus": "vt",
-    "number": 416,
-    "description": "Round off, 1/2 t. and hdspr. fwd. and salto fwd.",
-    "letter": null,
-    "dv": 4.2,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-417",
-    "apparatus": "vt",
-    "number": 417,
-    "description": "Round off, 1/2 t. and hdspr. fwd. and salto fwd.",
-    "letter": null,
-    "dv": 4.6,
+    "dv": 3.2,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -727,9 +663,45 @@
     "id": "vt-415",
     "apparatus": "vt",
     "number": 415,
-    "description": "Round off, 1/2 t. and hdspr. fwd. and salto fwd.",
+    "description": "Yurchenko straight with ½ t.",
     "letter": null,
-    "dv": 3.8,
+    "dv": 3.6,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-416",
+    "apparatus": "vt",
+    "number": 416,
+    "description": "Yurchenko straight with 1/1 t.",
+    "letter": null,
+    "dv": 4,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-417",
+    "apparatus": "vt",
+    "number": 417,
+    "description": "Yurchenko straight with 3/2 t.",
+    "letter": null,
+    "dv": 4.4,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-418",
+    "apparatus": "vt",
+    "number": 418,
+    "description": "Yurchenko straight with 2/1 t.",
+    "letter": null,
+    "dv": 4.8,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -739,9 +711,9 @@
     "id": "vt-419",
     "apparatus": "vt",
     "number": 419,
-    "description": "Round off, 1/2t. and hdspr. fwd. and salto fwd.",
+    "description": "Yurchenko straight with 5/2 t.",
     "letter": null,
-    "dv": 5,
+    "dv": 5.2,
     "elementGroup": null,
     "tags": [
       "salto_vault"
@@ -751,187 +723,31 @@
     "id": "vt-420",
     "apparatus": "vt",
     "number": 420,
-    "description": "Round off, 1/2 t. and hdspr. fwd. and salto fwd.",
+    "description": "Yurchenko Straight 3/1 t.",
     "letter": null,
-    "dv": 5.4,
+    "dv": 5.6,
     "elementGroup": null,
     "tags": [
       "salto_vault"
     ]
   },
   {
-    "id": "vt-501",
+    "id": "vt-421",
     "apparatus": "vt",
-    "number": 501,
-    "description": "Round off, handspring bwd.",
+    "number": 421,
+    "description": "Yurchenko Straight 7/2 t.",
     "letter": null,
-    "dv": 1.2,
-    "elementGroup": null,
-    "tags": []
-  },
-  {
-    "id": "vt-502",
-    "apparatus": "vt",
-    "number": 502,
-    "description": "Round off, handspring bwd. with 1/2 turn.",
-    "letter": null,
-    "dv": 1.4,
-    "elementGroup": null,
-    "tags": []
-  },
-  {
-    "id": "vt-503",
-    "apparatus": "vt",
-    "number": 503,
-    "description": "Round off, handspring bwd. with 1/1 turn.",
-    "letter": null,
-    "dv": 1.6,
-    "elementGroup": null,
-    "tags": []
-  },
-  {
-    "id": "vt-508",
-    "apparatus": "vt",
-    "number": 508,
-    "description": "Yurchenko t. with 1/2 t.",
-    "letter": null,
-    "dv": 2,
+    "dv": 6,
     "elementGroup": null,
     "tags": [
       "salto_vault"
     ]
   },
   {
-    "id": "vt-509",
+    "id": "vt-425",
     "apparatus": "vt",
-    "number": 509,
-    "description": "Yurchenko piked.",
-    "letter": null,
-    "dv": 2,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-511",
-    "apparatus": "vt",
-    "number": 511,
-    "description": "Yurchenko straight with 1/2t.",
-    "letter": null,
-    "dv": 2.8,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-510",
-    "apparatus": "vt",
-    "number": 510,
-    "description": "Yurchenko straight.",
-    "letter": null,
-    "dv": 2.8,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-507",
-    "apparatus": "vt",
-    "number": 507,
-    "description": "Round off, hdspr. bwd. and salto bwd. t.",
-    "letter": null,
-    "dv": 1.8,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-513",
-    "apparatus": "vt",
-    "number": 513,
-    "description": "Round off, 1/2 t. and handspring fwd.",
-    "letter": null,
-    "dv": 1.4,
-    "elementGroup": null,
-    "tags": []
-  },
-  {
-    "id": "vt-514",
-    "apparatus": "vt",
-    "number": 514,
-    "description": "Round off, 1/2 t. and hdspr. fwd. with 1/2 t.",
-    "letter": null,
-    "dv": 1.6,
-    "elementGroup": null,
-    "tags": []
-  },
-  {
-    "id": "vt-515",
-    "apparatus": "vt",
-    "number": 515,
-    "description": "Round off, 1/2 t. and hdspr. fwd. with 1/1t.",
-    "letter": null,
-    "dv": 1.8,
-    "elementGroup": null,
-    "tags": []
-  },
-  {
-    "id": "vt-516",
-    "apparatus": "vt",
-    "number": 516,
-    "description": "Round off, 1/2 t. and hdspr. fwd. and salto fwd.",
-    "letter": null,
-    "dv": 2.2,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-517",
-    "apparatus": "vt",
-    "number": 517,
-    "description": "Round off, 1/2 t. a. hdspr. fwd. and salto fwd. p.",
-    "letter": null,
-    "dv": 2.6,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-518",
-    "apparatus": "vt",
-    "number": 518,
-    "description": "Round off, 1/2 t. and hdspr. fwd. and salto fwd.",
-    "letter": null,
-    "dv": 3.4,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-519",
-    "apparatus": "vt",
-    "number": 519,
-    "description": "Yurchenko and salto bwd. tucked.",
-    "letter": null,
-    "dv": 4.8,
-    "elementGroup": null,
-    "tags": [
-      "salto_vault"
-    ]
-  },
-  {
-    "id": "vt-520",
-    "apparatus": "vt",
-    "number": 520,
-    "description": "Melissanidis piked.",
+    "number": 425,
+    "description": "Yurchenko and salto bwd. t.",
     "letter": null,
     "dv": 5.2,
     "elementGroup": null,
@@ -940,15 +756,329 @@
     ]
   },
   {
-    "id": "vt-521",
+    "id": "vt-426",
     "apparatus": "vt",
-    "number": 521,
-    "description": "Round off, 1/2 t.a. hdspr. fwd. and double salto fwd. tucked.",
+    "number": 426,
+    "description": "Melissanidis piked.",
+    "letter": null,
+    "dv": 5.6,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-431",
+    "apparatus": "vt",
+    "number": 431,
+    "description": "and handspring fwd.",
+    "letter": null,
+    "dv": 1.8,
+    "elementGroup": null,
+    "tags": []
+  },
+  {
+    "id": "vt-432",
+    "apparatus": "vt",
+    "number": 432,
+    "description": "Round off, ½ t. and hdspr. fwd. with ½ t.",
+    "letter": null,
+    "dv": 2,
+    "elementGroup": null,
+    "tags": []
+  },
+  {
+    "id": "vt-433",
+    "apparatus": "vt",
+    "number": 433,
+    "description": "Round off, ½ t. and hdspr. fwd. with 1/1 t.",
+    "letter": null,
+    "dv": 2.2,
+    "elementGroup": null,
+    "tags": []
+  },
+  {
+    "id": "vt-434",
+    "apparatus": "vt",
+    "number": 434,
+    "description": "Round off, ½ t. and hdspr. fwd. and salto fwd. tucked.",
+    "letter": null,
+    "dv": 2.6,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-435",
+    "apparatus": "vt",
+    "number": 435,
+    "description": "Round off, ½ t. and hdspr. fwd. and salto fwd. tucked with ½ t.",
+    "letter": null,
+    "dv": 3,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-437",
+    "apparatus": "vt",
+    "number": 437,
+    "description": "Round off, ½ t. a. hdspr. fwd. and salto fwd. p.",
+    "letter": null,
+    "dv": 3,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-438",
+    "apparatus": "vt",
+    "number": 438,
+    "description": "Round off, ½ t. and hdspr. fwd. and salto fwd. p. with ½ t.",
+    "letter": null,
+    "dv": 3.4,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-439",
+    "apparatus": "vt",
+    "number": 439,
+    "description": "Round off, ½ t. and hdspr. fwd. and salto fwd. str.",
+    "letter": null,
+    "dv": 3.8,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-440",
+    "apparatus": "vt",
+    "number": 440,
+    "description": "Round off, ½ t. and hdspr. fwd. and salto fwd. str. with ½ t.",
+    "letter": null,
+    "dv": 4.2,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-441",
+    "apparatus": "vt",
+    "number": 441,
+    "description": "Round off, ½ t. and hdspr. fwd. and salto fwd. str. with 1/1 t.",
+    "letter": null,
+    "dv": 4.6,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-442",
+    "apparatus": "vt",
+    "number": 442,
+    "description": "Round off, ½ t. and hdspr. fwd. and salto fwd. straight with 3/2 t.",
     "letter": null,
     "dv": 5,
     "elementGroup": null,
     "tags": [
       "salto_vault"
     ]
+  },
+  {
+    "id": "vt-443",
+    "apparatus": "vt",
+    "number": 443,
+    "description": "Round off, ½ t. and hdspr. fwd. and salto fwd. straight with 2/1 t.",
+    "letter": null,
+    "dv": 5.4,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-444",
+    "apparatus": "vt",
+    "number": 444,
+    "description": "Round off, ½ t. and hdspr. fwd. and salto fwd. str. with 5/2 t.",
+    "letter": null,
+    "dv": 5.8,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-449",
+    "apparatus": "vt",
+    "number": 449,
+    "description": "Round off, ½ t. a. hdspr. fwd. and double salto fwd. tucked.",
+    "letter": null,
+    "dv": 5.4,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-455",
+    "apparatus": "vt",
+    "number": 455,
+    "description": "Scherbo entry to back handspring.",
+    "letter": null,
+    "dv": 2.2,
+    "elementGroup": null,
+    "tags": []
+  },
+  {
+    "id": "vt-456",
+    "apparatus": "vt",
+    "number": 456,
+    "description": "Scherbo entry to back handspring with ½ turn.",
+    "letter": null,
+    "dv": 2.4,
+    "elementGroup": null,
+    "tags": []
+  },
+  {
+    "id": "vt-457",
+    "apparatus": "vt",
+    "number": 457,
+    "description": "Scherbo entry to back handspring with 1/1 turn.",
+    "letter": null,
+    "dv": 2.6,
+    "elementGroup": null,
+    "tags": []
+  },
+  {
+    "id": "vt-458",
+    "apparatus": "vt",
+    "number": 458,
+    "description": "Scherbo entry to salto bwd. tucked.",
+    "letter": null,
+    "dv": 2.8,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-459",
+    "apparatus": "vt",
+    "number": 459,
+    "description": "Scherbo entry to salto bwd. piked.",
+    "letter": null,
+    "dv": 3,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-460",
+    "apparatus": "vt",
+    "number": 460,
+    "description": "Scherbo entry to salto bwd. tucked with ½ turn.",
+    "letter": null,
+    "dv": 3,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-461",
+    "apparatus": "vt",
+    "number": 461,
+    "description": "Scherbo entry to salto bwd. tucked with 1/1 turn.",
+    "letter": null,
+    "dv": 3.4,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-462",
+    "apparatus": "vt",
+    "number": 462,
+    "description": "Scherbo entry to salto bwd. tucked with 3/2 turn.",
+    "letter": null,
+    "dv": 3.8,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-467",
+    "apparatus": "vt",
+    "number": 467,
+    "description": "Scherbo entry to salto bwd. straight.",
+    "letter": null,
+    "dv": 3.8,
+    "elementGroup": null,
+    "tags": [
+      "salto_vault"
+    ]
+  },
+  {
+    "id": "vt-468",
+    "apparatus": "vt",
+    "number": 468,
+    "description": "Scherbo with ½ t.",
+    "letter": null,
+    "dv": 4.2,
+    "elementGroup": null,
+    "tags": []
+  },
+  {
+    "id": "vt-469",
+    "apparatus": "vt",
+    "number": 469,
+    "description": "Scherbo with 1/1 t.",
+    "letter": null,
+    "dv": 4.6,
+    "elementGroup": null,
+    "tags": []
+  },
+  {
+    "id": "vt-470",
+    "apparatus": "vt",
+    "number": 470,
+    "description": "Scherbo with 3/2 t.",
+    "letter": null,
+    "dv": 5,
+    "elementGroup": null,
+    "tags": []
+  },
+  {
+    "id": "vt-471",
+    "apparatus": "vt",
+    "number": 471,
+    "description": "Scherbo with 2/1 t.",
+    "letter": null,
+    "dv": 5.4,
+    "elementGroup": null,
+    "tags": []
+  },
+  {
+    "id": "vt-472",
+    "apparatus": "vt",
+    "number": 472,
+    "description": "Scherbo with 5/2 t.",
+    "letter": null,
+    "dv": 5.8,
+    "elementGroup": null,
+    "tags": []
   }
 ]

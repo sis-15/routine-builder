@@ -1,0 +1,15 @@
+{
+  "name": "routine-builder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "normalize-skills": "node scripts/normalize-skills.mjs",
+    "import-cop": "node scripts/import-cop.mjs",
+    "sync:pdfjs": "node scripts/sync-pdfjs.mjs"
+  },
+  "devDependencies": {
+    "pdfjs-dist": "^4.10.38"
+  }
+}

@@ -110,8 +110,10 @@ function computeSlotStatuses(slots, evaluation, countingLimit) {
  */
 export function createBuilderView(elements, store) {
   const searchQueries = new Map();
+  let showingMissingSkillBanner = false;
 
   function setStatusMessage(message, isError = false) {
+    showingMissingSkillBanner = false;
     elements.statusBanner.textContent = message;
     elements.statusBanner.className = message
       ? `status-banner ${isError ? 'status-banner--error' : 'status-banner--info'}`
@@ -130,6 +132,15 @@ export function createBuilderView(elements, store) {
 
     const placeholder = isVault ? '-- Select Vault --' : '-- Select Skill --';
     const optionsHtml = [`<option value="">${placeholder}</option>`];
+    const hasSelected = Boolean(slot.skillId);
+    const selectedExists = hasSelected && skills.some((s) => s.id === slot.skillId);
+    if (hasSelected && !selectedExists) {
+      optionsHtml.push(
+        `<option value="${escapeHtml(slot.skillId)}" selected>[Removed in CoP] ${escapeHtml(
+          slot.skillId
+        )}</option>`
+      );
+    }
     for (const skill of filtered) {
       const selectedAttr = skill.id === slot.skillId ? ' selected' : '';
       optionsHtml.push(
@@ -202,10 +213,29 @@ export function createBuilderView(elements, store) {
     elements.apparatusTitle.textContent =
       APPARATUS_LABELS[state.apparatus] ?? state.apparatus.toUpperCase();
 
+    if (elements.catalogSourceBadge) {
+      if (state.customCatalogMeta) {
+        elements.catalogSourceBadge.textContent = `Custom: ${state.customCatalogMeta.sourceFilename}`;
+        elements.catalogSourceBadge.className = 'catalog-badge catalog-badge--custom';
+      } else {
+        elements.catalogSourceBadge.textContent = 'Built-in 2025–2028';
+        elements.catalogSourceBadge.className = 'catalog-badge';
+      }
+    }
+
     renderSavedRoutines(state);
 
     if (state.error) {
       setStatusMessage(state.error, true);
+    } else if (state.missingSlotSkills?.length > 0) {
+      const missingIds = state.missingSlotSkills.map((m) => m.skillId).join(', ');
+      setStatusMessage(
+        `Active routine references skill ID(s) removed in the active catalog: ${missingIds}. Please choose replacements.`,
+        true
+      );
+      showingMissingSkillBanner = true;
+    } else if (showingMissingSkillBanner) {
+      setStatusMessage('');
     }
 
     if (state.loading && state.skills.length === 0) {
@@ -215,6 +245,9 @@ export function createBuilderView(elements, store) {
     }
 
     const skillById = new Map(state.skills.map((s) => [s.id, s]));
+    const missingSlotSet = new Set(
+      (state.missingSlotSkills ?? []).map((m) => m.slotId)
+    );
     const slotStatuses = computeSlotStatuses(
       state.slots,
       state.evaluation,
@@ -226,7 +259,10 @@ export function createBuilderView(elements, store) {
       const isLast = index === state.slots.length - 1;
       const isDismountSlot = !isVault && isLast;
       const selectedSkill = slot.skillId ? skillById.get(slot.skillId) : null;
-      const status = slotStatuses.get(slot.slotId);
+      const isMissingSkill = missingSlotSet.has(slot.slotId);
+      const status = isMissingSkill
+        ? { label: 'Removed in CoP', tone: 'danger' }
+        : slotStatuses.get(slot.slotId);
       const query = searchQueries.get(slot.slotId) ?? '';
 
       const card = document.createElement('div');

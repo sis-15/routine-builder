@@ -23,29 +23,9 @@
     "id": "fx-1-3",
     "apparatus": "fx",
     "number": 3,
-    "description": "V-sit with legs horizontal. (2 s.).",
+    "description": "V-sit with legs horiz. (2 s.).",
     "letter": "C",
     "dv": 0.3,
-    "elementGroup": 1,
-    "tags": []
-  },
-  {
-    "id": "fx-1-9",
-    "apparatus": "fx",
-    "number": 9,
-    "description": "V-sit (2s) and press to hdst. (2s.). Also final phase with straddle.",
-    "letter": "C",
-    "dv": 0.3,
-    "elementGroup": 1,
-    "tags": []
-  },
-  {
-    "id": "fx-1-10",
-    "apparatus": "fx",
-    "number": 10,
-    "description": "Manna (2 s.) and press to hdst. (2 s.). Also final phase with straddle.",
-    "letter": "D",
-    "dv": 0.4,
     "elementGroup": 1,
     "tags": []
   },
@@ -53,7 +33,7 @@
     "id": "fx-1-7",
     "apparatus": "fx",
     "number": 7,
-    "description": "From stand, Swiss press to hdst. (2 s.).",
+    "description": "From straddle stand, press to hdst. (2 s.).",
     "letter": "A",
     "dv": 0.1,
     "elementGroup": 1,
@@ -63,9 +43,29 @@
     "id": "fx-1-8",
     "apparatus": "fx",
     "number": 8,
-    "description": "Piked body, str. arm or str. body, bent arm press to hdst. with legs together (2s.).",
+    "description": "Piked body, str. arm or str. body, bent arm press to hdst. with legs together (2 s.).",
     "letter": "B",
     "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "fx-1-9",
+    "apparatus": "fx",
+    "number": 9,
+    "description": "V-sit (2 s) and press to hdst. (2 s. ). Also final phase with straddle.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "fx-1-10",
+    "apparatus": "fx",
+    "number": 10,
+    "description": "Manna (2 s.) and press to hdst. (2 s.) . Also final phase with straddle.",
+    "letter": "D",
+    "dv": 0.4,
     "elementGroup": 1,
     "tags": []
   },
@@ -93,19 +93,9 @@
     "id": "fx-1-16",
     "apparatus": "fx",
     "number": 16,
-    "description": "From Manna (2s.), turn over (dislocation) to handstand (2 s.).",
+    "description": "From Manna (2 s.), turn over (dislocation) to handstand (2 s.).",
     "letter": "D",
     "dv": 0.4,
-    "elementGroup": 1,
-    "tags": []
-  },
-  {
-    "id": "fx-1-20",
-    "apparatus": "fx",
-    "number": 20,
-    "description": "Press or lower or swing to Japanese hdst. (2s.).",
-    "letter": "B",
-    "dv": 0.2,
     "elementGroup": 1,
     "tags": []
   },
@@ -116,6 +106,16 @@
     "description": "Handstand (2 s.).",
     "letter": "A",
     "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "fx-1-20",
+    "apparatus": "fx",
+    "number": 20,
+    "description": "Press or lower or swing to Japanese hdst. (2 s.).",
+    "letter": "B",
+    "dv": 0.2,
     "elementGroup": 1,
     "tags": []
   },
@@ -133,9 +133,19 @@
     "id": "fx-1-25",
     "apparatus": "fx",
     "number": 25,
-    "description": "Planche, legs straddle (2 s.). 26.",
+    "description": "Support scale, legs straddle (2 s.).",
     "letter": "A",
     "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "fx-1-26",
+    "apparatus": "fx",
+    "number": 26,
+    "description": "Support scale (2 s.).",
+    "letter": "B",
+    "dv": 0.2,
     "elementGroup": 1,
     "tags": []
   },
@@ -143,7 +153,7 @@
     "id": "fx-1-27",
     "apparatus": "fx",
     "number": 27,
-    "description": "Planche (2 s.). / Swallow (2 s.).",
+    "description": "Swallow (2 s.).",
     "letter": "C",
     "dv": 0.3,
     "elementGroup": 1,
@@ -153,7 +163,7 @@
     "id": "fx-1-31",
     "apparatus": "fx",
     "number": 31,
-    "description": "1/2 or 1/1 turn in handstand or to handstand.",
+    "description": "½ or 1/1 turn in handstand or to handstand.",
     "letter": "A",
     "dv": 0.1,
     "elementGroup": 1,
@@ -163,9 +173,19 @@
     "id": "fx-1-32",
     "apparatus": "fx",
     "number": 32,
-    "description": "From straddled planche (2 s.) press hdst. (2 s.).",
+    "description": "From straddled support scale (2 s.) press hdst.",
     "letter": "B",
     "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "fx-1-33",
+    "apparatus": "fx",
+    "number": 33,
+    "description": "From support scale 2 s. press handstand (2 s.).",
+    "letter": "C",
+    "dv": 0.3,
     "elementGroup": 1,
     "tags": []
   },
@@ -173,7 +193,7 @@
     "id": "fx-1-34",
     "apparatus": "fx",
     "number": 34,
-    "description": "From Planche 2 s. press handstand (2 s.).",
+    "description": "From Swallow 2 s. press to Japanese hdst. (2 s.).",
     "letter": "D",
     "dv": 0.4,
     "elementGroup": 1,
@@ -203,7 +223,7 @@
     "id": "fx-1-45",
     "apparatus": "fx",
     "number": 45,
-    "description": "Endo roll piked to handstand legs together (2 s.).",
+    "description": "Endo roll piked to handstand (2 s.). (legs together)",
     "letter": "C",
     "dv": 0.3,
     "elementGroup": 1,
@@ -243,7 +263,7 @@
     "id": "fx-1-62",
     "apparatus": "fx",
     "number": 62,
-    "description": "Any standing scale with 180° straddle, nohand hold (2s.).",
+    "description": "Any standing scale with 180 ° straddle, no hand hold (2 s.).",
     "letter": "B",
     "dv": 0.2,
     "elementGroup": 1,
@@ -263,7 +283,7 @@
     "id": "fx-1-68",
     "apparatus": "fx",
     "number": 68,
-    "description": "Jump bwd. with pike-stretch or with 1/1 turn to front support",
+    "description": "Jump bwd. with pike-stretch or with 1/1 turn to front support.",
     "letter": "B",
     "dv": 0.2,
     "elementGroup": 1,
@@ -280,30 +300,10 @@
     "tags": []
   },
   {
-    "id": "fx-1-79",
-    "apparatus": "fx",
-    "number": 79,
-    "description": "circle or flair.",
-    "letter": "A",
-    "dv": 0.1,
-    "elementGroup": 1,
-    "tags": []
-  },
-  {
     "id": "fx-1-74",
     "apparatus": "fx",
     "number": 74,
     "description": "Butterfly with 1/1 twist fwd. or bwd.",
-    "letter": "B",
-    "dv": 0.2,
-    "elementGroup": 1,
-    "tags": []
-  },
-  {
-    "id": "fx-1-80",
-    "apparatus": "fx",
-    "number": 80,
-    "description": "Circles or flair to handstand.",
     "letter": "B",
     "dv": 0.2,
     "elementGroup": 1,
@@ -316,6 +316,26 @@
     "description": "Butterfly with 2/1 twist.",
     "letter": "C",
     "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "fx-1-79",
+    "apparatus": "fx",
+    "number": 79,
+    "description": "1 circle or flair.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "fx-1-80",
+    "apparatus": "fx",
+    "number": 80,
+    "description": "Circles or flair to handstand.",
+    "letter": "B",
+    "dv": 0.2,
     "elementGroup": 1,
     "tags": []
   },
@@ -333,7 +353,7 @@
     "id": "fx-1-82",
     "apparatus": "fx",
     "number": 82,
-    "description": "Flair hopping with 360°t. bwd. thr. hdst. and back to flair (2 hops).",
+    "description": "Flair hopping with 360° t. bwd. thr. hdst and back to flair (2 hops).",
     "letter": "D",
     "dv": 0.4,
     "elementGroup": 1,
@@ -353,7 +373,7 @@
     "id": "fx-1-91",
     "apparatus": "fx",
     "number": 91,
-    "description": "Flair with 1/2 spindle.",
+    "description": "Flair with ½ spindle.",
     "letter": "A",
     "dv": 0.1,
     "elementGroup": 1,
@@ -383,7 +403,7 @@
     "id": "fx-1-98",
     "apparatus": "fx",
     "number": 98,
-    "description": "Flair with 1/2 spindle to handstand.",
+    "description": "Flair with ½ spindle to handstand.",
     "letter": "B",
     "dv": 0.2,
     "elementGroup": 1,
@@ -393,7 +413,7 @@
     "id": "fx-1-100",
     "apparatus": "fx",
     "number": 100,
-    "description": "Flair with > 270° spindle (in 2 circles) directly to handstand and continue to circle or flair.",
+    "description": "Flair with > 270º spindle (in 2 circles) directly to handstand and continue to circle or flair.",
     "letter": "D",
     "dv": 0.4,
     "elementGroup": 1,
@@ -403,17 +423,7 @@
     "id": "fx-1-103",
     "apparatus": "fx",
     "number": 103,
-    "description": "Russian wendeswing with 360° or 540°.",
-    "letter": "A",
-    "dv": 0.1,
-    "elementGroup": 1,
-    "tags": []
-  },
-  {
-    "id": "fx-1-109",
-    "apparatus": "fx",
-    "number": 109,
-    "description": "Roll bwd. through hdst. with 1/2t.",
+    "description": "Russian wendeswing with 360° or 540 °.",
     "letter": "A",
     "dv": 0.1,
     "elementGroup": 1,
@@ -423,7 +433,7 @@
     "id": "fx-1-104",
     "apparatus": "fx",
     "number": 104,
-    "description": "Russian wendeswing with 720° or 900°.",
+    "description": "Russian wendeswing with 720° or 900 °.",
     "letter": "B",
     "dv": 0.2,
     "elementGroup": 1,
@@ -436,6 +446,16 @@
     "description": "Russian wendeswing with 1080° or more.",
     "letter": "C",
     "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "fx-1-109",
+    "apparatus": "fx",
+    "number": 109,
+    "description": "Roll bwd. through hdst. with ½ t.",
+    "letter": "A",
+    "dv": 0.1,
     "elementGroup": 1,
     "tags": []
   },
@@ -453,7 +473,7 @@
     "id": "fx-2-1",
     "apparatus": "fx",
     "number": 1,
-    "description": "Forward handspring or flyspring. 2.",
+    "description": "Forward handspring or flyspring.",
     "letter": "A",
     "dv": 0.1,
     "elementGroup": 2,
@@ -483,7 +503,7 @@
     "id": "fx-2-13",
     "apparatus": "fx",
     "number": 13,
-    "description": "Salto fwd. tucked or piked, also with 1/2t.",
+    "description": "Salto fwd. tucked or piked, also with ½ t.",
     "letter": "A",
     "dv": 0.1,
     "elementGroup": 2,
@@ -493,7 +513,7 @@
     "id": "fx-2-14",
     "apparatus": "fx",
     "number": 14,
-    "description": "Salto fwd. straight, also with 1/2 t.",
+    "description": "Salto fwd. straight, also with ½ t.",
     "letter": "B",
     "dv": 0.2,
     "elementGroup": 2,
@@ -503,7 +523,7 @@
     "id": "fx-2-16",
     "apparatus": "fx",
     "number": 16,
-    "description": "Double salto fwd. tucked, also with 1/2t.",
+    "description": "Double salto fwd. tucked, also with ½ t.",
     "letter": "D",
     "dv": 0.4,
     "elementGroup": 2,
@@ -515,7 +535,7 @@
     "id": "fx-2-17",
     "apparatus": "fx",
     "number": 17,
-    "description": "Double salto fwd. piked, also with 1/2t.",
+    "description": "Double salto fwd. piked, also with ½ t.",
     "letter": "E",
     "dv": 0.5,
     "elementGroup": 2,
@@ -524,16 +544,64 @@
     ]
   },
   {
-    "id": "fx-2-36",
+    "id": "fx-2-20",
     "apparatus": "fx",
-    "number": 36,
-    "description": "Double salto fwd. tucked with 1/1 turn.",
+    "number": 20,
+    "description": "Salto tucked with 1/1 t., also with 3/2 t.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "fx-2-27",
+    "apparatus": "fx",
+    "number": 27,
+    "description": "Salto fwd. str. with 1/1 t., also with 3/2 t.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "fx-2-28",
+    "apparatus": "fx",
+    "number": 28,
+    "description": "Salto fwd. str. with 2/1 t.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "fx-2-29",
+    "apparatus": "fx",
+    "number": 29,
+    "description": "Salto fwd. str. with 5/2 t.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "fx-2-30",
+    "apparatus": "fx",
+    "number": 30,
+    "description": "Salto fwd. str. with 3/1 t.",
     "letter": "F",
     "dv": 0.6,
     "elementGroup": 2,
-    "tags": [
-      "multi_salto"
-    ]
+    "tags": []
+  },
+  {
+    "id": "fx-2-36",
+    "apparatus": "fx",
+    "number": 36,
+    "description": "Salto fwd. str. with 7/2 t.",
+    "letter": "G",
+    "dv": 0.7,
+    "elementGroup": 2,
+    "tags": []
   },
   {
     "id": "fx-2-38",
@@ -544,6 +612,18 @@
     "dv": 0.2,
     "elementGroup": 2,
     "tags": []
+  },
+  {
+    "id": "fx-2-41",
+    "apparatus": "fx",
+    "number": 41,
+    "description": "Double salto fwd. tucked with 1/1 turn.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": [
+      "multi_salto"
+    ]
   },
   {
     "id": "fx-2-42",
@@ -561,7 +641,7 @@
     "id": "fx-2-46",
     "apparatus": "fx",
     "number": 46,
-    "description": "Jump fwd. with 1/2 t. to dbl. salto bwd. Tuck",
+    "description": "Jump fwd. with ½ t. to dbl. salto bwd. t.",
     "letter": "D",
     "dv": 0.4,
     "elementGroup": 2,
@@ -573,9 +653,9 @@
     "id": "fx-2-48",
     "apparatus": "fx",
     "number": 48,
-    "description": "Double salto fwd. piked or straight with 3/2turn.",
-    "letter": "G",
-    "dv": 0.7,
+    "description": "Double salto fwd. str. with 3/2 turn.",
+    "letter": "H",
+    "dv": 0.8,
     "elementGroup": 2,
     "tags": [
       "multi_salto"
@@ -617,17 +697,19 @@
     "id": "fx-3-4",
     "apparatus": "fx",
     "number": 4,
-    "description": "Salto bwd. with 1/1 t. and salto bwd.",
+    "description": "Double salto bwd. t. or piked with 1/1 t. Also Arabian double t. or p. with ½ t.",
     "letter": "D",
     "dv": 0.4,
     "elementGroup": 3,
-    "tags": []
+    "tags": [
+      "multi_salto"
+    ]
   },
   {
     "id": "fx-3-5",
     "apparatus": "fx",
     "number": 5,
-    "description": "Double salto bwd. tucked with 2/1 t. or double salto bwd t. with 3/2 t..or salto bwd.",
+    "description": "Double salto bwd. tucked with 2/1 t.",
     "letter": "E",
     "dv": 0.5,
     "elementGroup": 3,
@@ -648,10 +730,42 @@
     ]
   },
   {
+    "id": "fx-3-7",
+    "apparatus": "fx",
+    "number": 7,
+    "description": "Salto backwards tucked or piked w. ½ t. or Arabian tucked or piked.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "fx-3-8",
+    "apparatus": "fx",
+    "number": 8,
+    "description": "Salto backwards str. w. ½ t. or 1/1 t.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "fx-3-10",
+    "apparatus": "fx",
+    "number": 10,
+    "description": "Arabian double tucked or piked or double salto bwd. t. or p. with ½ t.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": [
+      "multi_salto"
+    ]
+  },
+  {
     "id": "fx-3-11",
     "apparatus": "fx",
     "number": 11,
-    "description": "Arabian jumpbwd. to double salto fwd piked, also with 12. Double salto bwd. tucked with 5/2t.",
+    "description": "Double salto bwd. t. with 3/2 t. or Salto bwd. str. 3/2 to fwd. salto tucked",
     "letter": "E",
     "dv": 0.5,
     "elementGroup": 3,
@@ -663,9 +777,31 @@
     "id": "fx-3-12",
     "apparatus": "fx",
     "number": 12,
-    "description": "Double salto bwd. tucked with 5/2t.",
+    "description": "Double salto bwd. tucked with 5/2 t.",
     "letter": "F",
     "dv": 0.6,
+    "elementGroup": 3,
+    "tags": [
+      "multi_salto"
+    ]
+  },
+  {
+    "id": "fx-3-13",
+    "apparatus": "fx",
+    "number": 13,
+    "description": "Back handspring .",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "fx-3-15",
+    "apparatus": "fx",
+    "number": 15,
+    "description": "Double salto bwd. piked.",
+    "letter": "C",
+    "dv": 0.3,
     "elementGroup": 3,
     "tags": [
       "multi_salto"
@@ -676,62 +812,8 @@
     "apparatus": "fx",
     "number": 18,
     "description": "Triple salto bwd. tucked.",
-    "letter": "I",
-    "dv": 0.9,
-    "elementGroup": 3,
-    "tags": [
-      "multi_salto"
-    ]
-  },
-  {
-    "id": "fx-3-7",
-    "apparatus": "fx",
-    "number": 7,
-    "description": "Salto backwards tucked or piked W. 1/2 t. or Arabian tucked or piked.",
-    "letter": "A",
-    "dv": 0.1,
-    "elementGroup": 3,
-    "tags": []
-  },
-  {
-    "id": "fx-3-8",
-    "apparatus": "fx",
-    "number": 8,
-    "description": "Salto backwards str. w. 1/ t or or 1/1 t.",
-    "letter": "B",
-    "dv": 0.2,
-    "elementGroup": 3,
-    "tags": []
-  },
-  {
-    "id": "fx-3-10",
-    "apparatus": "fx",
-    "number": 10,
-    "description": "Arabian jump bwd. to double salto fwd tucked, also with 1/2 t.",
-    "letter": "D",
-    "dv": 0.4,
-    "elementGroup": 3,
-    "tags": [
-      "multi_salto"
-    ]
-  },
-  {
-    "id": "fx-3-13",
-    "apparatus": "fx",
-    "number": 13,
-    "description": "Back handspring.",
-    "letter": "A",
-    "dv": 0.1,
-    "elementGroup": 3,
-    "tags": []
-  },
-  {
-    "id": "fx-3-16",
-    "apparatus": "fx",
-    "number": 16,
-    "description": "Double salto bwd. piked.",
-    "letter": "D",
-    "dv": 0.4,
+    "letter": "H",
+    "dv": 0.8,
     "elementGroup": 3,
     "tags": [
       "multi_salto"
@@ -742,17 +824,87 @@
     "apparatus": "fx",
     "number": 24,
     "description": "Triple salto bwd. piked.",
-    "letter": "J",
-    "dv": 1,
+    "letter": "I",
+    "dv": 0.9,
     "elementGroup": 3,
     "tags": [
       "multi_salto"
     ]
   },
   {
+    "id": "fx-3-26",
+    "apparatus": "fx",
+    "number": 26,
+    "description": "Salto backwards tucked w. 3/2 t. .",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "fx-3-27",
+    "apparatus": "fx",
+    "number": 27,
+    "description": "Salto bwd. str. with 3/2 t. or 2/1 t.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "fx-3-28",
+    "apparatus": "fx",
+    "number": 28,
+    "description": "Salto bwd. str. with 5/2 t.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
     "id": "fx-3-29",
     "apparatus": "fx",
     "number": 29,
+    "description": "Salto bwd. str. with 7/2 t.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "fx-3-31",
+    "apparatus": "fx",
+    "number": 31,
+    "description": "Jump bwd. with ½ t. to roll fwd.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "fx-3-34",
+    "apparatus": "fx",
+    "number": 34,
+    "description": "Salto bwd. str. with 3/1 t.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "fx-3-36",
+    "apparatus": "fx",
+    "number": 36,
+    "description": "Salto bwd. str. with 4/1 t.",
+    "letter": "F",
+    "dv": 0.6,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "fx-3-41",
+    "apparatus": "fx",
+    "number": 41,
     "description": "Double salto straddled with 1/1 t.",
     "letter": "E",
     "dv": 0.5,
@@ -762,54 +914,34 @@
     ]
   },
   {
-    "id": "fx-3-31",
+    "id": "fx-3-42",
     "apparatus": "fx",
-    "number": 31,
-    "description": "Jump bwd. with 1/2 t. to roll fwd.",
-    "letter": "A",
-    "dv": 0.1,
-    "elementGroup": 3,
-    "tags": []
-  },
-  {
-    "id": "fx-3-35",
-    "apparatus": "fx",
-    "number": 35,
-    "description": "Salto bwd. str. with 1/1 and salto bwd piked.",
-    "letter": "E",
-    "dv": 0.5,
-    "elementGroup": 3,
-    "tags": []
-  },
-  {
-    "id": "fx-3-30",
-    "apparatus": "fx",
-    "number": 30,
-    "description": "Double salto str W 5/2 t.",
-    "letter": "H",
-    "dv": 0.8,
-    "elementGroup": 3,
-    "tags": [
-      "multi_salto"
-    ]
-  },
-  {
-    "id": "fx-3-36",
-    "apparatus": "fx",
-    "number": 36,
-    "description": "Salto bwd. str. with 2/1 and salto bwd piked.",
+    "number": 42,
+    "description": "Salto bwd. str. with 2/1 t and salto bwd piked.",
     "letter": "F",
     "dv": 0.6,
     "elementGroup": 3,
     "tags": []
   },
   {
-    "id": "fx-3-42",
+    "id": "fx-3-46",
     "apparatus": "fx",
-    "number": 42,
-    "description": "Double salto bwd. str. with 3/2 t. or Arabian Jump bwd. to dbl. salto fwd. str. with 1/1t.",
-    "letter": "G",
-    "dv": 0.7,
+    "number": 46,
+    "description": "Double salto bwd. straight.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": [
+      "multi_salto"
+    ]
+  },
+  {
+    "id": "fx-3-47",
+    "apparatus": "fx",
+    "number": 47,
+    "description": "Arabian double salto straight or double salto bwd. straight with ½ t.",
+    "letter": "E",
+    "dv": 0.5,
     "elementGroup": 3,
     "tags": [
       "multi_salto"
@@ -819,7 +951,7 @@
     "id": "fx-3-48",
     "apparatus": "fx",
     "number": 48,
-    "description": "Double salto bwd. straight with 1/1t. or Arabian jump bwd. to dbl. salto fwd. str. with 1/2 t.",
+    "description": "Double salto bwd. str. with 3/2 t. or arabian Jump bwd. to dbl. salto fwd. str. with 1/1 t.",
     "letter": "F",
     "dv": 0.6,
     "elementGroup": 3,
@@ -828,10 +960,10 @@
     ]
   },
   {
-    "id": "fx-3-41",
+    "id": "fx-3-53",
     "apparatus": "fx",
-    "number": 41,
-    "description": "Double salto bwd. straight or Double salto bwd.",
+    "number": 53,
+    "description": "Double salto bwd. straight with 1/1 t. or arabian Jump bwd. to dbl. salto fwd. str. with ½ t.",
     "letter": "E",
     "dv": 0.5,
     "elementGroup": 3,
@@ -843,9 +975,9 @@
     "id": "fx-3-54",
     "apparatus": "fx",
     "number": 54,
-    "description": "Double salto bwd. str. with 2/1t.",
-    "letter": "G",
-    "dv": 0.7,
+    "description": "Double salto bwd. str. with 2/1 t.",
+    "letter": "F",
+    "dv": 0.6,
     "elementGroup": 3,
     "tags": [
       "multi_salto"
@@ -855,9 +987,9 @@
     "id": "fx-3-60",
     "apparatus": "fx",
     "number": 60,
-    "description": "Double salto bwd. with 7/2t.",
-    "letter": "H",
-    "dv": 0.8,
+    "description": "Double salto bwd. str. with 5/2 t.",
+    "letter": "G",
+    "dv": 0.7,
     "elementGroup": 3,
     "tags": [
       "multi_salto"
@@ -867,154 +999,12 @@
     "id": "fx-3-66",
     "apparatus": "fx",
     "number": 66,
-    "description": "Double salto bwd. str. with 3/1t.",
-    "letter": "I",
-    "dv": 0.9,
+    "description": "Double salto bwd. str. with 3/1 t.",
+    "letter": "H",
+    "dv": 0.8,
     "elementGroup": 3,
     "tags": [
       "multi_salto"
     ]
-  },
-  {
-    "id": "fx-3-72",
-    "apparatus": "fx",
-    "number": 72,
-    "description": "Double salto bwd. str. with 7/2t.",
-    "letter": "J",
-    "dv": 1,
-    "elementGroup": 3,
-    "tags": [
-      "multi_salto"
-    ]
-  },
-  {
-    "id": "fx-4-2",
-    "apparatus": "fx",
-    "number": 2,
-    "description": "Salto fwd. tucked with 1/1 t., also with 3/2 t.",
-    "letter": "A",
-    "dv": 0.1,
-    "elementGroup": 4,
-    "tags": []
-  },
-  {
-    "id": "fx-4-3",
-    "apparatus": "fx",
-    "number": 3,
-    "description": "Salto fwd. str. with 1/1 t., also with 3/2 t.",
-    "letter": "C",
-    "dv": 0.3,
-    "elementGroup": 4,
-    "tags": []
-  },
-  {
-    "id": "fx-4-4",
-    "apparatus": "fx",
-    "number": 4,
-    "description": "Salto fwd. str. with 2/1 t.",
-    "letter": "D",
-    "dv": 0.4,
-    "elementGroup": 4,
-    "tags": []
-  },
-  {
-    "id": "fx-4-5",
-    "apparatus": "fx",
-    "number": 5,
-    "description": "Salto fwd. str. with 5/2t",
-    "letter": "E",
-    "dv": 0.5,
-    "elementGroup": 4,
-    "tags": []
-  },
-  {
-    "id": "fx-4-6",
-    "apparatus": "fx",
-    "number": 6,
-    "description": "Salto fwd. str. with 3/1t.",
-    "letter": "F",
-    "dv": 0.6,
-    "elementGroup": 4,
-    "tags": []
-  },
-  {
-    "id": "fx-4-8",
-    "apparatus": "fx",
-    "number": 8,
-    "description": "Salto backwards str. W. 1/1 t",
-    "letter": "B",
-    "dv": 0.2,
-    "elementGroup": 4,
-    "tags": []
-  },
-  {
-    "id": "fx-4-9",
-    "apparatus": "fx",
-    "number": 9,
-    "description": "Salto bwd. str. with 3/2 t. or 2/1t.",
-    "letter": "C",
-    "dv": 0.3,
-    "elementGroup": 4,
-    "tags": []
-  },
-  {
-    "id": "fx-4-10",
-    "apparatus": "fx",
-    "number": 10,
-    "description": "Salto bwd. str. with 5/2 t.",
-    "letter": "D",
-    "dv": 0.4,
-    "elementGroup": 4,
-    "tags": []
-  },
-  {
-    "id": "fx-4-11",
-    "apparatus": "fx",
-    "number": 11,
-    "description": "Salto bwd. str. with 7/2t",
-    "letter": "E",
-    "dv": 0.5,
-    "elementGroup": 4,
-    "tags": []
-  },
-  {
-    "id": "fx-4-14",
-    "apparatus": "fx",
-    "number": 14,
-    "description": "Salto backwards tucked W. 3/2 t.",
-    "letter": "B",
-    "dv": 0.2,
-    "elementGroup": 4,
-    "tags": []
-  },
-  {
-    "id": "fx-4-22",
-    "apparatus": "fx",
-    "number": 22,
-    "description": "Salto bwd. str. with 3/1t.",
-    "letter": "D",
-    "dv": 0.4,
-    "elementGroup": 4,
-    "tags": []
-  },
-  {
-    "id": "fx-4-24",
-    "apparatus": "fx",
-    "number": 24,
-    "description": "Salto bwd. str. with 4/1t.",
-    "letter": "F",
-    "dv": 0.6,
-    "elementGroup": 4,
-    "tags": []
-  },
-  {
-    "id": "fx-4-36",
-    "apparatus": "fx",
-    "number": 36,
-    "description": "Salto fwd. str. with 7/2 t.",
-    "letter": "G",
-    "dv": 0.7,
-    "elementGroup": 4,
-    "tags": []
   }
 ]

@@ -131,3 +131,52 @@ test('Store save/load/delete and export/import JSON validate skill IDs', async (
   store.deleteSavedRoutine(saved.id);
   assert.equal(store.getState().savedRoutines.length, 0);
 });
+
+test('Store applyCustomCatalog updates DVs, flags removed skills, persists to localStorage, and resetCustomCatalog restores built-in', async () => {
+  const env = createMockGlobals();
+  const store = createStore();
+  await store.init();
+
+  const initialSlots = store.getState().slots;
+  store.updateSlot(initialSlots[0].slotId, { skillId: 'fx-1-1' }); // A (0.1)
+  store.updateSlot(initialSlots[7].slotId, { skillId: 'fx-3-3' }); // C (0.3)
+
+  const beforeSv = store.getState().evaluation.startValue;
+  const fullCatalog = await store.getFullCatalog();
+
+  // Upgrade fx-1-1 from 0.1 to 0.3 (C) and remove fx-3-3 in custom catalog
+  const customFx = fullCatalog.fx
+    .filter((s) => s.id !== 'fx-3-3')
+    .map((s) => (s.id === 'fx-1-1' ? { ...s, letter: 'C', dv: 0.3 } : s));
+
+  const applySummary = store.applyCustomCatalog(
+    { ...fullCatalog, fx: customFx },
+    { sourceFilename: 'MAG_CoP_2026.pdf' }
+  );
+
+  assert.equal(applySummary.removedInActiveDraft.length, 1);
+  assert.equal(applySummary.removedInActiveDraft[0].skillId, 'fx-3-3');
+
+  const updatedState = store.getState();
+  assert.equal(updatedState.customCatalogMeta.sourceFilename, 'MAG_CoP_2026.pdf');
+  assert.equal(updatedState.missingSlotSkills.length, 1);
+  assert.equal(updatedState.missingSlotSkills[0].skillId, 'fx-3-3');
+  assert.equal(updatedState.evaluation.difficultyValue, 0.3);
+  assert.notEqual(updatedState.evaluation.startValue, beforeSv);
+  assert.ok(env.storage.has('cop_custom_catalog_v1'));
+
+  // Reload store -> restores custom catalog from localStorage automatically
+  const reloadedStore = createStore();
+  await reloadedStore.init();
+  assert.equal(reloadedStore.getState().customCatalogMeta.sourceFilename, 'MAG_CoP_2026.pdf');
+  assert.equal(reloadedStore.getState().evaluation.difficultyValue, 0.3);
+
+  // Reset to built-in
+  await reloadedStore.resetCustomCatalog();
+  const resetState = reloadedStore.getState();
+  assert.equal(resetState.customCatalogMeta, null);
+  assert.equal(resetState.missingSlotSkills.length, 0);
+  assert.equal(resetState.evaluation.difficultyValue, 0.4); // fx-1-1 (0.1) + fx-3-3 (0.3)
+  assert.equal(resetState.evaluation.startValue, beforeSv);
+  assert.ok(!env.storage.has('cop_custom_catalog_v1'));
+});
