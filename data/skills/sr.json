@@ -1,0 +1,1372 @@
+[
+  {
+    "id": "sr-1-1",
+    "apparatus": "sr",
+    "number": 1,
+    "description": "Uprise fwd. to support.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-7",
+    "apparatus": "sr",
+    "number": 7,
+    "description": "From any support scale, swallow or swing bwd in support, roll forward to bwd swing in hang.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-8",
+    "apparatus": "sr",
+    "number": 8,
+    "description": "Uprise fwd and counter salto fwd. to bwd swing in hang.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-19",
+    "apparatus": "sr",
+    "number": 19,
+    "description": "From hang, felge upward to support.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-20",
+    "apparatus": "sr",
+    "number": 20,
+    "description": "Swing fwd. through hdst.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-21",
+    "apparatus": "sr",
+    "number": 21,
+    "description": "Tucked double salto bwd. to hang",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-22",
+    "apparatus": "sr",
+    "number": 22,
+    "description": "Piked or straight double salto bwd. to hang.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-25",
+    "apparatus": "sr",
+    "number": 25,
+    "description": "Dislocate bwd. piked or straight.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-31",
+    "apparatus": "sr",
+    "number": 31,
+    "description": "Uprise bwd. to support.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-32",
+    "apparatus": "sr",
+    "number": 32,
+    "description": "Uprise bwd. str. through handstand.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-38",
+    "apparatus": "sr",
+    "number": 38,
+    "description": "Backward swing to salto fwd. piked to support",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-39",
+    "apparatus": "sr",
+    "number": 39,
+    "description": "Honma straight.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-37",
+    "apparatus": "sr",
+    "number": 37,
+    "description": "Inlocate piked or straight.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-43",
+    "apparatus": "sr",
+    "number": 43,
+    "description": "Slow inlocate from hang.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-45",
+    "apparatus": "sr",
+    "number": 45,
+    "description": "Double salto fwd. piked or straight to hang.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-44",
+    "apparatus": "sr",
+    "number": 44,
+    "description": "Double salto fwd. tucked to hang.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-49",
+    "apparatus": "sr",
+    "number": 49,
+    "description": "Kip to support.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-56",
+    "apparatus": "sr",
+    "number": 56,
+    "description": "Back kip to support.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-55",
+    "apparatus": "sr",
+    "number": 55,
+    "description": "Back kip with bent arms to support.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-61",
+    "apparatus": "sr",
+    "number": 61,
+    "description": "Fwd. swing to swing bwd. in hang.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-67",
+    "apparatus": "sr",
+    "number": 67,
+    "description": "From support or cross, felge bwd. piked or straight with bent arms to support.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-63",
+    "apparatus": "sr",
+    "number": 63,
+    "description": "Bwd. swing, salto piked to support.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-75",
+    "apparatus": "sr",
+    "number": 75,
+    "description": "Swing fwd. to handstand or giant swing bwd to handstand (2 s.).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-74",
+    "apparatus": "sr",
+    "number": 74,
+    "description": "Back kip or roll bwd str. with bent arms to handstand (2 s.).",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-81",
+    "apparatus": "sr",
+    "number": 81,
+    "description": "Uprise bwd. to handstand or giant swing fwd to handstand (2 s.).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-86",
+    "apparatus": "sr",
+    "number": 86,
+    "description": "From support swing bwd. to handstand (2 s.).",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-87",
+    "apparatus": "sr",
+    "number": 87,
+    "description": "Honma and swing bwd. to handstand (2s.).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-1-88",
+    "apparatus": "sr",
+    "number": 88,
+    "description": "Honma str. and swing bwd. to handstand (2s.).",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "sr-2-1",
+    "apparatus": "sr",
+    "number": 1,
+    "description": "L-sit (2s.) or straddled L-sit (2 s.).",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-2",
+    "apparatus": "sr",
+    "number": 2,
+    "description": "V-sit (2 s.).",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-4",
+    "apparatus": "sr",
+    "number": 4,
+    "description": "Inverted cross (2 s.)",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-7",
+    "apparatus": "sr",
+    "number": 7,
+    "description": "Hanging scale rearways (back lever) (2s.).",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-9",
+    "apparatus": "sr",
+    "number": 9,
+    "description": "Support scale (planche)(2s.).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-10",
+    "apparatus": "sr",
+    "number": 10,
+    "description": "Support scale at ring height (swallow or maltese cross) (2s.).",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-11",
+    "apparatus": "sr",
+    "number": 11,
+    "description": "Inverted swallow (2 s.).",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-13",
+    "apparatus": "sr",
+    "number": 13,
+    "description": "Hanging scale frontways (front lever) (2s.).",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-15",
+    "apparatus": "sr",
+    "number": 15,
+    "description": "Any cross (2s.)or V cross (2 s.).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-19",
+    "apparatus": "sr",
+    "number": 19,
+    "description": "Support scale straddled (2 s.).",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-22",
+    "apparatus": "sr",
+    "number": 22,
+    "description": "V Cross, press to V-sit (2 sec.).",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-23",
+    "apparatus": "sr",
+    "number": 23,
+    "description": "Vertical pull up with str. arms to V-cross (2s.).",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-25",
+    "apparatus": "sr",
+    "number": 25,
+    "description": "Press to hdst. with bent body and bent arms (2s)",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-26",
+    "apparatus": "sr",
+    "number": 26,
+    "description": "Press to hdst. with str. body a. bent arms or b.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-27",
+    "apparatus": "sr",
+    "number": 27,
+    "description": "Press to hdst. with str. body and str. arms from support or support scale (2 s.).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-28",
+    "apparatus": "sr",
+    "number": 28,
+    "description": "Press to hdst. with str. body and str. arms from swallow (2s.).",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-31",
+    "apparatus": "sr",
+    "number": 31,
+    "description": "Slow roll fwd. piked with bent arms, to support. 32. Slow roll fwd. straight with bent arms, to",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-32",
+    "apparatus": "sr",
+    "number": 32,
+    "description": "Slow roll fwd. straight with bent arms, to",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-38",
+    "apparatus": "sr",
+    "number": 38,
+    "description": "Slow roll bwd. slowly and straight. body to Lsit (2s.).",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-39",
+    "apparatus": "sr",
+    "number": 39,
+    "description": "Slow roll fwd. straight to cross or L-cross (2s.).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-50",
+    "apparatus": "sr",
+    "number": 50,
+    "description": "Vertical pull up with bent arms to hanging scale rearways (2s.).",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-51",
+    "apparatus": "sr",
+    "number": 51,
+    "description": "Vertical pull up with straight arms to hanging scale rearways (2 s.).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-52",
+    "apparatus": "sr",
+    "number": 52,
+    "description": "Slow Roll bwd. with straight body to cross, L- 53.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-58",
+    "apparatus": "sr",
+    "number": 58,
+    "description": "From or through hanging scale rearways pull",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-56",
+    "apparatus": "sr",
+    "number": 56,
+    "description": "Fr. cross or L-cr., move fwd. to back lever (2s.).",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-57",
+    "apparatus": "sr",
+    "number": 57,
+    "description": "Vertical pull up to L-sit (2 s.).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-60",
+    "apparatus": "sr",
+    "number": 60,
+    "description": "Through hanging scale rearways pull with str. body through cross to inv. swallow (2 s.).",
+    "letter": "F",
+    "dv": 0.6,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-62",
+    "apparatus": "sr",
+    "number": 62,
+    "description": "From hdst., lower horiz. to back lever (2 s.).",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-63",
+    "apparatus": "sr",
+    "number": 63,
+    "description": "From sup. or cross, lower slowly to hang, and pull with str. arms to cross (2 s.).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-64",
+    "apparatus": "sr",
+    "number": 64,
+    "description": "Vertical pull up to cross or L-cross (2 s.).",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-65",
+    "apparatus": "sr",
+    "number": 65,
+    "description": "From planche, lower horiz. and slowly to hanging scale rw. and press to swallow (2s.) or from swallow same to planche or planche to planche.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-66",
+    "apparatus": "sr",
+    "number": 66,
+    "description": "From hang vertical pull up, slowly with straight arms through cross to inverted swallow (2 s.).",
+    "letter": "G",
+    "dv": 0.7,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-68",
+    "apparatus": "sr",
+    "number": 68,
+    "description": "From handstand, lower slowly through inverted 69.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-70",
+    "apparatus": "sr",
+    "number": 70,
+    "description": "From swallow, press to support scale (2 s.).",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-71",
+    "apparatus": "sr",
+    "number": 71,
+    "description": "From swallow, lower slowly to hanging scale, press to swallow (2 s.).",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-72",
+    "apparatus": "sr",
+    "number": 72,
+    "description": "From hanging scale rw. press to swallow (also to Support Scale) (2 S.).",
+    "letter": "F",
+    "dv": 0.6,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-75",
+    "apparatus": "sr",
+    "number": 75,
+    "description": "From cross or L-cross, press to L-sit (2 s.).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-77",
+    "apparatus": "sr",
+    "number": 77,
+    "description": "From L-cross, press to inverted cross (2 s.).",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-78",
+    "apparatus": "sr",
+    "number": 78,
+    "description": "From cross, press with straight body to inverted cross (2 s.).",
+    "letter": "F",
+    "dv": 0.6,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-84",
+    "apparatus": "sr",
+    "number": 84,
+    "description": "From swallow, press to inverted cross (2s.).",
+    "letter": "F",
+    "dv": 0.6,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-88",
+    "apparatus": "sr",
+    "number": 88,
+    "description": "From cross, press to planche without first going to support (2 s.).",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-89",
+    "apparatus": "sr",
+    "number": 89,
+    "description": "From cross, press to swallow (2 s.).",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-90",
+    "apparatus": "sr",
+    "number": 90,
+    "description": "Through hang rearways press and straight body to inverted cross (2s.)",
+    "letter": "G",
+    "dv": 0.7,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-94",
+    "apparatus": "sr",
+    "number": 94,
+    "description": "From inverted cross lower slowly to inverted hang and felge bwd. slowly to cross (2s.)",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-95",
+    "apparatus": "sr",
+    "number": 95,
+    "description": "From inverted cross lower slowly to inverted",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-101",
+    "apparatus": "sr",
+    "number": 101,
+    "description": "Roll bwd. slowly with str. arms and body to free sup. scale (2s.).",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-107",
+    "apparatus": "sr",
+    "number": 107,
+    "description": "Slow Roll bwd. with str. body to swallow (2 s.).",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-108",
+    "apparatus": "sr",
+    "number": 108,
+    "description": "Roll backward slowly with straight arms and body to inverted cross through swallow.",
+    "letter": "F",
+    "dv": 0.6,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-118",
+    "apparatus": "sr",
+    "number": 118,
+    "description": "Slow roll fwd. with straight body through cross and press to support scale without first going to support (2 s.).",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-119",
+    "apparatus": "sr",
+    "number": 119,
+    "description": "Slow roll fwd. with straight body through cross to inverted cross (2 s.).",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-120",
+    "apparatus": "sr",
+    "number": 120,
+    "description": "Azarian to inverted Swallow (2s.).",
+    "letter": "F",
+    "dv": 0.6,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-124",
+    "apparatus": "sr",
+    "number": 124,
+    "description": "Slow roll fwd. with str. body to Cross",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-125",
+    "apparatus": "sr",
+    "number": 125,
+    "description": "Slow roll forward with straight body through cross to swallow (2 sec).",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-132",
+    "apparatus": "sr",
+    "number": 132,
+    "description": "From hang vertical pull up to swallow (2 s.).",
+    "letter": "F",
+    "dv": 0.6,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-130",
+    "apparatus": "sr",
+    "number": 130,
+    "description": "From hang vertical pull up support and press to hdst. with straight body and straight arms.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-137",
+    "apparatus": "sr",
+    "number": 137,
+    "description": "From hang vertical pull up thr. swallow to sup.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-2-138",
+    "apparatus": "sr",
+    "number": 138,
+    "description": "From hang vertical pull up to inv. cross (2s.).",
+    "letter": "G",
+    "dv": 0.7,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "sr-3-2",
+    "apparatus": "sr",
+    "number": 2,
+    "description": "Uprise fwd. to L-sit, (2 s.).",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-3",
+    "apparatus": "sr",
+    "number": 3,
+    "description": "Uprise fwd. to V-sit (2s.).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-8",
+    "apparatus": "sr",
+    "number": 8,
+    "description": "Kip to L-sit (2 s.).",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-9",
+    "apparatus": "sr",
+    "number": 9,
+    "description": "Kip to V-sit (2 S.).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-14",
+    "apparatus": "sr",
+    "number": 14,
+    "description": "Honma to L-sit (2 s.).",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-15",
+    "apparatus": "sr",
+    "number": 15,
+    "description": "Homna to V-sit (2 s.).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-16",
+    "apparatus": "sr",
+    "number": 16,
+    "description": "Honma to cross / L-cross (2 s.).",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-17",
+    "apparatus": "sr",
+    "number": 17,
+    "description": "Honma to V cross (2s.).",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-22",
+    "apparatus": "sr",
+    "number": 22,
+    "description": "Bwd. swing, salto fwd p. to cross or L-cross (2s.).",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-27",
+    "apparatus": "sr",
+    "number": 27,
+    "description": "Uprise fwd. to cross or L-cross (2 s.).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-33",
+    "apparatus": "sr",
+    "number": 33,
+    "description": "Uprise bwd. to cross or L-cross (2 s.).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-39",
+    "apparatus": "sr",
+    "number": 39,
+    "description": "Kip to cross, or L-cross (2 s.).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-45",
+    "apparatus": "sr",
+    "number": 45,
+    "description": "Back kip to cross or L-cross (2 s.).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-42",
+    "apparatus": "sr",
+    "number": 42,
+    "description": "Kip to inverted swallow (2 s.).",
+    "letter": "F",
+    "dv": 0.6,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-40",
+    "apparatus": "sr",
+    "number": 40,
+    "description": "Kip to V cross (2 s.).",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-46",
+    "apparatus": "sr",
+    "number": 46,
+    "description": "Back kip to support scale (2 s.).",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-47",
+    "apparatus": "sr",
+    "number": 47,
+    "description": "Back kip to swallow (2 s.).",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-50",
+    "apparatus": "sr",
+    "number": 50,
+    "description": "Felge upward to support with straddled legs supported above the rings (2 s.).",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-53",
+    "apparatus": "sr",
+    "number": 53,
+    "description": "Back kip to inverted cross (2 s.).",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-56",
+    "apparatus": "sr",
+    "number": 56,
+    "description": "Felge upward to support scale straddled (2s.)",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-57",
+    "apparatus": "sr",
+    "number": 57,
+    "description": "Felge upward to cross or L-cross (2 s.).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-58",
+    "apparatus": "sr",
+    "number": 58,
+    "description": "Felge upward to support scale (2 s.).",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-59",
+    "apparatus": "sr",
+    "number": 59,
+    "description": "Felge upward to Swallow (2 s.).",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-60",
+    "apparatus": "sr",
+    "number": 60,
+    "description": "Uprise forward to inverted swallow (2s.).",
+    "letter": "F",
+    "dv": 0.6,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-65",
+    "apparatus": "sr",
+    "number": 65,
+    "description": "Felge upward to invert. cross (2 s.).",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-68",
+    "apparatus": "sr",
+    "number": 68,
+    "description": "Uprise bwd. to support scale straddled (2 s.).",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-70",
+    "apparatus": "sr",
+    "number": 70,
+    "description": "Uprise bwd. to support scale (2 s.).",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-71",
+    "apparatus": "sr",
+    "number": 71,
+    "description": "Uprise bwd. to sup. scale at ring height (2s.).",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-77",
+    "apparatus": "sr",
+    "number": 77,
+    "description": "Uprise bwd. to inverted cross (2s.).",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-3-82",
+    "apparatus": "sr",
+    "number": 82,
+    "description": "Felge bwd. straight to free sup. scale. (2s.)",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "sr-4-1",
+    "apparatus": "sr",
+    "number": 1,
+    "description": "Salto fwd. piked or straight, also with 1/2 t.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "sr-4-2",
+    "apparatus": "sr",
+    "number": 2,
+    "description": "Salto fwd. piked or straight with 1/1t.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "sr-4-3",
+    "apparatus": "sr",
+    "number": 3,
+    "description": "Salto fwd. piked or straight with 3/2t.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "sr-4-4",
+    "apparatus": "sr",
+    "number": 4,
+    "description": "Salto fwd. piked or straight with 2/1 t.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "sr-4-9",
+    "apparatus": "sr",
+    "number": 9,
+    "description": "Double salto fwd. tucked or tucked with 1/2 t.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "sr-4-10",
+    "apparatus": "sr",
+    "number": 10,
+    "description": "Double salto fwd. tucked with 3/2t (also 1/1t.)",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "sr-4-16",
+    "apparatus": "sr",
+    "number": 16,
+    "description": "Double salto fwd. piked or piked with 1/2 t.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "sr-4-17",
+    "apparatus": "sr",
+    "number": 17,
+    "description": "Double salto fwd. piked with 3/2 t. (also 1/1 t.).",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "sr-4-25",
+    "apparatus": "sr",
+    "number": 25,
+    "description": "Salto bwd. piked or straight also with 1/2.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "sr-4-26",
+    "apparatus": "sr",
+    "number": 26,
+    "description": "Salto bwd. straight with 1/1 t.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "sr-4-27",
+    "apparatus": "sr",
+    "number": 27,
+    "description": "Salto bwd. straight with 2/1 t. or 3/2 t.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "sr-4-29",
+    "apparatus": "sr",
+    "number": 29,
+    "description": "Salto bwd. straight with 3/1t.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "sr-4-32",
+    "apparatus": "sr",
+    "number": 32,
+    "description": "Double salto bwd. tucked or piked.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "sr-4-33",
+    "apparatus": "sr",
+    "number": 33,
+    "description": "Double salto bwd. straight.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "sr-4-36",
+    "apparatus": "sr",
+    "number": 36,
+    "description": "Triple salto bwd. tucked.",
+    "letter": "G",
+    "dv": 0.7,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "sr-4-42",
+    "apparatus": "sr",
+    "number": 42,
+    "description": "Triple salto bwd. piked.",
+    "letter": "I",
+    "dv": 0.9,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "sr-4-45",
+    "apparatus": "sr",
+    "number": 45,
+    "description": "Double salto bwd. t. with 1/2 or 1/1t.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "sr-4-48",
+    "apparatus": "sr",
+    "number": 48,
+    "description": "Double salto bwd. t. with 5/2 t.",
+    "letter": "F",
+    "dv": 0.6,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "sr-4-47",
+    "apparatus": "sr",
+    "number": 47,
+    "description": "Double salto bwd. t. with 2/1t.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "sr-4-51",
+    "apparatus": "sr",
+    "number": 51,
+    "description": "Salto bwd. str. with 1/1 t. and salto t.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "sr-4-52",
+    "apparatus": "sr",
+    "number": 52,
+    "description": "Double salto bwd. straight with 1/2 or 1/1t.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "sr-4-54",
+    "apparatus": "sr",
+    "number": 54,
+    "description": "Double salto bwd. straight with 3/2 or 2/1 t.",
+    "letter": "F",
+    "dv": 0.6,
+    "elementGroup": 4,
+    "tags": []
+  }
+]
