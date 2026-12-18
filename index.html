@@ -13,9 +13,13 @@
           <h1>MAG Routine Builder</h1>
           <p class="app-header__subtitle">
             2025–2028 FIG Code of Points &amp; USAG MDP Start Value Calculator
+            <span id="catalog-source-badge" class="catalog-badge">Built-in 2025–2028</span>
           </p>
         </div>
         <div class="app-header__links no-print">
+          <button type="button" id="open-cop-modal-btn" class="btn">
+            Update Code of Points (PDF)
+          </button>
           <a
             class="btn"
             href="./TrimmedCoP2025-2028.pdf"
@@ -180,6 +184,70 @@
           <span id="total-start-value">0.0</span>
         </div>
       </aside>
+    </div>
+
+    <div
+      id="cop-modal"
+      class="modal hidden no-print"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cop-modal-title"
+    >
+      <div class="modal__dialog">
+        <div class="modal__header">
+          <div>
+            <h2 id="cop-modal-title">Update Code of Points (PDF)</h2>
+            <p class="muted-text">
+              Drop either a full official FIG MAG CoP PDF or a trimmed element-table PDF.
+            </p>
+          </div>
+          <button
+            type="button"
+            id="cop-modal-close-btn"
+            class="btn btn--icon"
+            aria-label="Close modal"
+          >
+            ×
+          </button>
+        </div>
+
+        <div id="cop-dropzone" class="cop-dropzone">
+          <p class="cop-dropzone__title">Drag &amp; drop a FIG MAG CoP PDF here</p>
+          <p class="muted-text">Runs 100% locally in your browser via PDF.js</p>
+          <button type="button" id="cop-browse-btn" class="btn">
+            Choose PDF File
+          </button>
+          <input
+            type="file"
+            id="cop-pdf-input"
+            accept=".pdf,application/pdf"
+            class="hidden"
+          />
+        </div>
+
+        <div id="cop-progress-wrap" class="cop-progress hidden">
+          <span id="cop-progress-label" class="muted-text"></span>
+          <progress id="cop-progress-bar" value="0" max="1"></progress>
+        </div>
+
+        <div id="cop-error-box" class="status-banner status-banner--error hidden"></div>
+
+        <div id="cop-review-panel" class="cop-review hidden"></div>
+
+        <div class="modal__footer">
+          <button type="button" id="cop-reset-btn" class="btn btn--danger-ghost hidden">
+            Reset to Built-in Code
+          </button>
+          <div class="modal__footer-right">
+            <button type="button" id="cop-download-zip-btn" class="btn" disabled>
+              Download cop-skills.zip
+            </button>
+            <button type="button" id="cop-apply-btn" class="btn btn--primary" disabled>
+              Apply in Browser
+            </button>
+          </div>
+        </div>
+      </div>
     </div>
 
     <script type="module" src="./src/main.js"></script>

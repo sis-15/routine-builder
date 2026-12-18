@@ -4,6 +4,7 @@ import { resolveApparatusRule } from '../engine/validators.js';
 
 const WORKSPACE_STORAGE_KEY = 'mag_routine_builder.workspace.v1';
 const SAVED_ROUTINES_STORAGE_KEY = 'mag_routine_builder.saved.v1';
+const CUSTOM_CATALOG_STORAGE_KEY = 'cop_custom_catalog_v1';
 const DEFAULT_NON_VT_SLOTS = 8;
 
 const VALID_LEVELS = new Set(['mdp-8', 'mdp-9', 'mdp-10', 'fig']);
@@ -62,6 +63,7 @@ export function createStore() {
     level: 'mdp-10',
     drafts: createInitialDrafts(),
     savedRoutines: [],
+    customCatalogMeta: null,
     loading: true,
     error: null,
   };
@@ -147,6 +149,34 @@ export function createStore() {
           );
         }
       }
+
+      const rawCustomCatalog = localStorage.getItem(CUSTOM_CATALOG_STORAGE_KEY);
+      if (rawCustomCatalog) {
+        const parsedCatalog = safeParseJson(rawCustomCatalog);
+        if (
+          parsedCatalog &&
+          typeof parsedCatalog === 'object' &&
+          parsedCatalog.skillsByApparatus &&
+          typeof parsedCatalog.skillsByApparatus === 'object'
+        ) {
+          state.customCatalogMeta = {
+            sourceFilename:
+              typeof parsedCatalog.sourceFilename === 'string'
+                ? parsedCatalog.sourceFilename
+                : 'Custom PDF',
+            importedAt:
+              typeof parsedCatalog.importedAt === 'string'
+                ? parsedCatalog.importedAt
+                : new Date().toISOString(),
+          };
+          for (const app of APPARATUSES) {
+            const list = parsedCatalog.skillsByApparatus[app];
+            if (Array.isArray(list)) {
+              skillsCache.set(app, list);
+            }
+          }
+        }
+      }
     } catch {
       // Ignore malformed localStorage data.
     }
@@ -227,6 +257,24 @@ export function createStore() {
     return resolveApparatusRule(rulebook, state.level, state.apparatus);
   }
 
+  function getMissingSlotSkills() {
+    const skillsList = skillsCache.get(state.apparatus);
+    if (!skillsList) return [];
+    const validIds = new Set(skillsList.map((s) => s.id));
+    const draft = getActiveDraft();
+    const missing = [];
+    draft.slots.forEach((slot, idx) => {
+      if (slot.skillId && !validIds.has(slot.skillId)) {
+        missing.push({
+          slotId: slot.slotId,
+          slotNumber: idx + 1,
+          skillId: slot.skillId,
+        });
+      }
+    });
+    return missing;
+  }
+
   function getPublicState() {
     const draft = getActiveDraft();
     return {
@@ -239,6 +287,8 @@ export function createStore() {
       stuckDismount: draft.stuckDismount,
       drafts: state.drafts,
       savedRoutines: state.savedRoutines,
+      customCatalogMeta: state.customCatalogMeta,
+      missingSlotSkills: getMissingSlotSkills(),
       skills: skillsCache.get(state.apparatus) ?? [],
       rulebook,
       apparatusRule: getApparatusRule(),
@@ -529,6 +579,94 @@ export function createStore() {
     emit();
   }
 
+  async function getFullCatalog() {
+    await Promise.all(APPARATUSES.map((app) => ensureApparatusSkills(app)));
+    const catalog = {};
+    for (const app of APPARATUSES) {
+      catalog[app] = skillsCache.get(app) ?? [];
+    }
+    return catalog;
+  }
+
+  function applyCustomCatalog(skillsByApparatus, meta = {}) {
+    if (!skillsByApparatus || typeof skillsByApparatus !== 'object') {
+      throw new Error('Custom catalog must be an object keyed by apparatus.');
+    }
+
+    const sourceFilename =
+      typeof meta.sourceFilename === 'string' && meta.sourceFilename.trim()
+        ? meta.sourceFilename.trim()
+        : 'Custom CoP PDF';
+    const importedAt =
+      typeof meta.importedAt === 'string' ? meta.importedAt : new Date().toISOString();
+
+    const normalizedCatalog = {};
+    const validIdsByApp = {};
+    for (const app of APPARATUSES) {
+      const list = Array.isArray(skillsByApparatus[app]) ? skillsByApparatus[app] : [];
+      normalizedCatalog[app] = list;
+      skillsCache.set(app, list);
+      validIdsByApp[app] = new Set(list.map((s) => s.id));
+    }
+
+    state.customCatalogMeta = { sourceFilename, importedAt };
+
+    try {
+      localStorage.setItem(
+        CUSTOM_CATALOG_STORAGE_KEY,
+        JSON.stringify({
+          sourceFilename,
+          importedAt,
+          skillsByApparatus: normalizedCatalog,
+        })
+      );
+    } catch {
+      // Ignore storage quota errors while still updating in-memory cache.
+    }
+
+    const removedInActiveDraft = getMissingSlotSkills();
+    const removedInSavedRoutines = [];
+    for (const saved of state.savedRoutines) {
+      const validIds = validIdsByApp[saved.apparatus] ?? new Set();
+      for (const slot of saved.slots ?? []) {
+        if (slot.skillId && !validIds.has(slot.skillId)) {
+          removedInSavedRoutines.push({
+            routineId: saved.id,
+            routineName: saved.name,
+            apparatus: saved.apparatus,
+            skillId: slot.skillId,
+          });
+        }
+      }
+    }
+
+    emit();
+    return { removedInActiveDraft, removedInSavedRoutines };
+  }
+
+  async function resetCustomCatalog() {
+    try {
+      localStorage.removeItem(CUSTOM_CATALOG_STORAGE_KEY);
+    } catch {
+      // Ignore storage errors cleanly.
+    }
+    state.customCatalogMeta = null;
+    skillsCache.clear();
+    inflightSkills.clear();
+    state.loading = true;
+    state.error = null;
+    emit();
+
+    try {
+      await ensureApparatusSkills(state.apparatus);
+      state.loading = false;
+    } catch (err) {
+      state.loading = false;
+      state.error = err instanceof Error ? err.message : String(err);
+    }
+    emit();
+  }
+
   function subscribe(listener) {
     listeners.add(listener);
     return () => listeners.delete(listener);
@@ -538,6 +676,9 @@ export function createStore() {
     init,
     subscribe,
     getState: getPublicState,
+    getFullCatalog,
+    applyCustomCatalog,
+    resetCustomCatalog,
     setApparatus,
     setLevel,
     updateDraftFields,

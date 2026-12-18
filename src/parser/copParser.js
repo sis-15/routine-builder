@@ -136,12 +136,85 @@ function isNoiseItem(item) {
   if (!s) return true;
   if (/Men[’']s Artistic Gymnastics/i.test(s)) return true;
   if (/2025-2028\s+Code\s+of\s+Points/i.test(s)) return true;
+  if (/^Code\s+MAG\b/i.test(s)) return true;
   if (/^Prohibited\s+for\s+juniors?\.?$/i.test(s)) return true;
+  if (/^Interdit\s+pour\s+juniors?\.?$/i.test(s)) return true;
+  if (/^Prohibido\s+para\s+j[uú]niors?\.?$/i.test(s)) return true;
+  if (item.y < 28 && /^\d{1,3}$/.test(s) && item.height <= 8) return true;
+  if (/^\*+$/.test(s) && (item.y < 65 || item.height >= 10)) return true;
   return false;
 }
 
+const EN_KEYWORDS_RE =
+  /\b(with|and|from|to|also|or|handstand|hdst|fwd|bwd|str|tuck|tucked|pike|piked|turn|support|supported|above|rings|hang|swing|circle|press|scale|salto|vault|straddle|straddled|straight|bent|arm|arms|legs|hips|half|roll|walkover|scissor|flair|flairs|uprise|giant|dismount)\b/gi;
+const FR_ES_KEYWORDS_RE =
+  /\b(avec|et|depuis|pour|aussi|ou|appui|renvers[eé]|avant|arri[eè]re|group[eé]|carp[eé]|tendu|tournant|suspension|suspensi[oó]n|[eé]lan|[eé]lancer|[eé]querre|ciseau|cercle|grand|sortie|mortal|apoyo|invertido|adelante|atr[aá]s|agrupado|carpado|extendido|giro|con|desde|para|tambi[eé]n|salida|dominaci[oó]n|molino|paloma|rondada|rodar|braquial|abiertas|suivi|bascule|seguido|banda|cubital)\b/gi;
+
+function scoreEnglishVsFrEs(text) {
+  const enMatches = text.match(EN_KEYWORDS_RE)?.length ?? 0;
+  const frEsMatches = text.match(FR_ES_KEYWORDS_RE)?.length ?? 0;
+  return { enMatches, frEsMatches };
+}
+
+function detectTrilingualContext(ctx) {
+  const hasMultiLangEgHeader =
+    /\s-\s/.test(ctx.egTitle) &&
+    /(?:Elements|Éléments|Elementos|Sauts|Saltos|Swings|Élans|Vuelos|Strength|Force|Fuerza|Sorties|Salidas)/i.test(
+      `${ctx.egRawText ?? ''} ${ctx.egTitle}`
+    );
+
+  const minHeaderY = ctx.egHeaderY !== null ? ctx.egHeaderY - 4 : 520;
+  const sampleItems = ctx.bodyItems.filter(
+    (it) =>
+      it.y < minHeaderY &&
+      it.y >= 60 &&
+      it.height < 9 &&
+      !isSkillNumberToken(it) &&
+      !/^([A-F])\s*=\s*0[,.]\d/.test(it.str.trim())
+  );
+
+  const statsByFont = new Map();
+  for (const it of sampleItems) {
+    const entry = statsByFont.get(it.fontName) ?? { count: 0, text: [] };
+    entry.count += 1;
+    entry.text.push(it.str.trim());
+    statsByFont.set(it.fontName, entry);
+  }
+
+  let frEsFontName = null;
+  let maxFrEsScore = 0;
+
+  for (const [fontName, info] of statsByFont) {
+    const joined = info.text.join(' ');
+    const { enMatches, frEsMatches } = scoreEnglishVsFrEs(joined);
+    if (frEsMatches >= 5 && frEsMatches > enMatches && frEsMatches > maxFrEsScore) {
+      maxFrEsScore = frEsMatches;
+      frEsFontName = fontName;
+    }
+  }
+
+  const englishFontNames = new Set();
+  for (const [fontName, info] of statsByFont) {
+    if (fontName === frEsFontName) continue;
+    const joined = info.text.join(' ');
+    const { enMatches, frEsMatches } = scoreEnglishVsFrEs(joined);
+    if (enMatches >= 1 && enMatches > frEsMatches) {
+      englishFontNames.add(fontName);
+    }
+  }
+
+  const isTrilingual =
+    hasMultiLangEgHeader || (frEsFontName !== null && englishFontNames.size > 0);
+
+  return {
+    isTrilingual,
+    frEsFontName: isTrilingual ? frEsFontName : null,
+    englishFontNames: isTrilingual ? englishFontNames : new Set(),
+  };
+}
+
 function detectPageContext(items, pageHeight, currentApparatus) {
-  const bodyItems = items.filter((it) => it.y >= 42 && !isNoiseItem(it));
+  const bodyItems = items.filter((it) => it.y >= 16 && !isNoiseItem(it));
   const topBandY = pageHeight * 0.82;
   const topItems = bodyItems.filter((it) => it.y >= topBandY);
 
@@ -158,6 +231,7 @@ function detectPageContext(items, pageHeight, currentApparatus) {
   // Detect EG Header (e.g. "EG IV: Dismounts")
   let egNumber = null;
   let egTitle = '';
+  let egRawText = '';
   let egHeaderY = null;
   let attributionFontName = null;
 
@@ -172,6 +246,7 @@ function detectPageContext(items, pageHeight, currentApparatus) {
       .filter((it) => Math.abs(it.y - egStartItem.y) <= 3.5 && !/^([A-F])\s*=/.test(it.str.trim()))
       .sort((a, b) => a.x - b.x);
     const fullEgText = egLineItems.map((it) => it.str.trim()).join(' ').replace(/\s+/g, ' ');
+    egRawText = fullEgText;
     const egMatch = fullEgText.match(/^EG\s*(IV|V|III|II|I)\s*:?\s*(.*)$/i);
     if (egMatch) {
       egNumber = ROMAN_TO_GROUP[egMatch[1].toUpperCase()] ?? null;
@@ -193,7 +268,8 @@ function detectPageContext(items, pageHeight, currentApparatus) {
 
   const isVaultTable =
     !hasValueHeaderRow &&
-    (hasVaultTitle || (largeDecimals.length >= 2 && threeDigitSkills.length >= 2));
+    threeDigitSkills.length >= 2 &&
+    (hasVaultTitle || largeDecimals.length >= 2);
 
   if (!hasValueHeaderRow && !isVaultTable) {
     // Check if section cover page hints next apparatus
@@ -241,6 +317,7 @@ function detectPageContext(items, pageHeight, currentApparatus) {
     apparatus: detectedApparatus,
     egNumber,
     egTitle,
+    egRawText,
     egHeaderY,
     attributionFontName,
     valueHeaders,
@@ -329,7 +406,7 @@ function isAttributionItem(item, attributionFontName) {
   return true;
 }
 
-function joinCellLines(items) {
+function groupIntoLines(items) {
   const sorted = [...items].sort((a, b) => b.y - a.y || a.x - b.x);
   const lines = [];
   for (const it of sorted) {
@@ -340,20 +417,157 @@ function joinCellLines(items) {
       lines.push({ y: it.y, items: [it] });
     }
   }
-  return lines
-    .map((line) =>
-      line.items
-        .sort((a, b) => a.x - b.x)
-        .map((it) => it.str.trim())
-        .join(' ')
-    )
+  return lines.map((line) => {
+    const ordered = line.items.sort((a, b) => a.x - b.x);
+    return {
+      y: line.y,
+      items: ordered,
+      text: ordered.map((it) => it.str.trim()).join(' ').replace(/\s+/g, ' ').trim(),
+    };
+  });
+}
+
+function joinCellLines(items) {
+  return groupIntoLines(items)
+    .map((line) => line.text)
     .join(' ')
     .replace(/\s+/g, ' ')
     .trim();
 }
 
+function isEnglishLine(line, englishFontNames) {
+  const nonNumItems = line.items.filter((it) => !isSkillNumberToken(it));
+  if (nonNumItems.length === 0) return false;
+  const hasEnFont = nonNumItems.some(
+    (it) => englishFontNames.has(it.fontName) && /[a-zA-Z]{2,}/.test(it.str)
+  );
+  if (!hasEnFont) return false;
+  const { enMatches, frEsMatches } = scoreEnglishVsFrEs(line.text);
+  return frEsMatches <= enMatches;
+}
+
+function isContinuationEnLine(line, frEsFontName, prevText) {
+  const nonNumItems = line.items.filter((it) => !isSkillNumberToken(it));
+  if (nonNumItems.length === 0) return false;
+  const { enMatches, frEsMatches } = scoreEnglishVsFrEs(line.text);
+  if (frEsMatches > enMatches) return false;
+  if (/[àéèêîôùûçáíóúñ]/i.test(line.text)) return false;
+  if (/^\([A-ZÀ-ÿ][^)]*\)$/.test(line.text)) return false;
+
+  const frEsCount = frEsFontName
+    ? nonNumItems.filter((it) => it.fontName === frEsFontName).length
+    : 0;
+
+  if (frEsCount > 0) {
+    // Only allow a frEsFontName line if inside an unclosed paren with no FR/ES words
+    return hasUnclosedParen(prevText) && frEsMatches === 0;
+  }
+
+  // Distinct non-FR/ES font line: continue if previous line didn't end a complete sentence,
+  // or if it has unclosed parens, or if the line contains English keywords.
+  const prevEndedSentence = /\.\s*$/.test(prevText.trim()) && !hasUnclosedParen(prevText);
+  if (prevEndedSentence && enMatches === 0) return false;
+  return true;
+}
+
+function hasUnclosedParen(text) {
+  const opens = (text.match(/\(/g) ?? []).length;
+  const closes = (text.match(/\)/g) ?? []).length;
+  return opens > closes;
+}
+
+/**
+ * Extract clean English text from either a monolingual or trilingual (FR/EN/ES) cell.
+ */
+function extractCellDescription(descItems, skillNumber, trilingualCtx) {
+  if (!trilingualCtx.isTrilingual) {
+    const fullText = joinCellLines(descItems);
+    return fullText.replace(new RegExp(`^${skillNumber}\\s*\\.*\\s*`), '').trim();
+  }
+
+  const lines = groupIntoLines(descItems);
+  const { englishFontNames, frEsFontName } = trilingualCtx;
+
+  if (englishFontNames && englishFontNames.size > 0) {
+    const firstEnIdx = lines.findIndex((line) => isEnglishLine(line, englishFontNames));
+    if (firstEnIdx !== -1) {
+      const enLines = [lines[firstEnIdx]];
+      for (let i = firstEnIdx + 1; i < lines.length; i += 1) {
+        const line = lines[i];
+        const prevText = enLines.map((l) => l.text).join(' ');
+        if (
+          isEnglishLine(line, englishFontNames) ||
+          isContinuationEnLine(line, frEsFontName, prevText)
+        ) {
+          enLines.push(line);
+        } else {
+          break;
+        }
+      }
+
+      return enLines
+        .map((l) => l.text)
+        .join(' ')
+        .replace(new RegExp(`^${skillNumber}\\s*\\.*\\s*`), '')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+  }
+
+  // Fallback for rare trilingual cells where English forgot to switch font (e.g. 3 stacked blocks)
+  const cleanedLines = lines
+    .map((l, idx) =>
+      idx === 0 ? l.text.replace(new RegExp(`^${skillNumber}\\s*\\.*\\s*`), '').trim() : l.text
+    )
+    .filter(Boolean);
+
+  const joined = cleanedLines.join(' ').replace(/\s+/g, ' ').trim();
+  const sentences = joined
+    .split(/(?<=[.)])\s+/)
+    .map((s) => s.trim())
+    .filter(Boolean);
+
+  if (sentences.length >= 2) {
+    const enSentences = sentences.filter((s) => {
+      const { enMatches, frEsMatches } = scoreEnglishVsFrEs(s);
+      return enMatches > frEsMatches;
+    });
+    if (enSentences.length > 0) {
+      return enSentences.join(' ').replace(/\s+/g, ' ').trim();
+    }
+  }
+
+  if (cleanedLines.length >= 3) {
+    let bestLine = cleanedLines[1];
+    let bestNet = -Infinity;
+    for (const lineText of cleanedLines) {
+      const { enMatches, frEsMatches } = scoreEnglishVsFrEs(lineText);
+      const net = enMatches - frEsMatches;
+      if (net > bestNet) {
+        bestNet = net;
+        bestLine = lineText;
+      }
+    }
+    return bestLine.replace(/\s+/g, ' ').trim();
+  }
+
+  return joined;
+}
+
+function filterDisconnectedBottomFootnote(items, anchorY) {
+  const hasMidCellText = items.some((it) => it.y >= 65 && it.y < anchorY - 4);
+  return items.filter((it) => {
+    if (it.y < 65) {
+      if (!hasMidCellText && anchorY - it.y > 45) return false;
+      if (/^-\s+/.test(it.str.trim())) return false;
+    }
+    return true;
+  });
+}
+
 function parseStandardPage(ctx, page, warnings) {
   const cols = calibrateStandardColumns(ctx, page.pageWidth);
+  const trilingualCtx = detectTrilingualContext(ctx);
   const minHeaderY = ctx.egHeaderY !== null ? ctx.egHeaderY - 4 : page.pageHeight * 0.85;
 
   const contentItems = ctx.bodyItems.filter(
@@ -374,7 +588,7 @@ function parseStandardPage(ctx, page, warnings) {
 
   for (let r = 0; r < rowTops.length; r += 1) {
     const rowTop = rowTops[r] + 4;
-    const rowBottom = r + 1 < rowTops.length ? rowTops[r + 1] + 4 : 40;
+    const rowBottom = r + 1 < rowTops.length ? rowTops[r + 1] + 4 : 16;
 
     for (const col of cols) {
       const cellItems = contentItems.filter(
@@ -423,25 +637,22 @@ function parseStandardPage(ctx, page, warnings) {
         }
       }
 
-      const descItems = cellItems.filter(
+      let descItems = cellItems.filter(
         (it) =>
           !(it.height >= 11.5 && /^[FGHIJ]$/.test(it.str.trim())) &&
           !isAttributionItem(it, ctx.attributionFontName) &&
           !(Math.abs(it.y - anchor.y) <= 2.5 && it.x < anchor.x - 2)
       );
+      descItems = filterDisconnectedBottomFootnote(descItems, anchor.y);
 
-      let fullText = joinCellLines(descItems);
-      // Strip leading "<num>." (including space before dot or missing dot fallback)
-      fullText = fullText
-        .replace(new RegExp(`^${skillNumber}\\s*\\.*\\s*`), '')
-        .trim();
+      const fullText = extractCellDescription(descItems, skillNumber, trilingualCtx);
 
       if (!fullText || !/[a-zA-Z]{2,}/.test(fullText)) {
         // Empty numbered grid slot or punctuation/diagram marker only
         continue;
       }
 
-      if (/\b\d{1,3}\.\s+[A-Z]/.test(fullText)) {
+      if (/(?:^|[^\d/])\b\d{1,3}\.\s+[A-Z]/.test(fullText)) {
         warnings.push(
           `Page ${page.pageNumber} (${ctx.apparatus} EG${ctx.egNumber} #${skillNumber}): Possible merged skill number in description: "${fullText}"`
         );
@@ -462,6 +673,7 @@ function parseStandardPage(ctx, page, warnings) {
 }
 
 function parseVaultPage(ctx, page, warnings) {
+  const trilingualCtx = detectTrilingualContext(ctx);
   const minHeaderY = ctx.egHeaderY !== null ? ctx.egHeaderY - 4 : page.pageHeight * 0.85;
   const contentItems = ctx.bodyItems.filter((it) => it.y < minHeaderY);
 
@@ -495,7 +707,7 @@ function parseVaultPage(ctx, page, warnings) {
 
   for (let r = 0; r < rowTops.length; r += 1) {
     const rowTop = rowTops[r] + 4;
-    const rowBottom = r + 1 < rowTops.length ? rowTops[r + 1] + 4 : 40;
+    const rowBottom = r + 1 < rowTops.length ? rowTops[r + 1] + 4 : 16;
 
     for (const col of cols) {
       const cellItems = contentItems.filter(
@@ -521,16 +733,16 @@ function parseVaultPage(ctx, page, warnings) {
         (it) => it.height >= 10 && /^\d\.\d$/.test(it.str.trim())
       );
 
-      const descItems = cellItems.filter(
+      let descItems = cellItems.filter(
         (it) =>
           it !== dvItem &&
           it.height < 9.5 &&
           !isAttributionItem(it, ctx.attributionFontName) &&
           !(Math.abs(it.y - anchor.y) <= 2.5 && it.x < anchor.x - 2)
       );
+      descItems = filterDisconnectedBottomFootnote(descItems, anchor.y);
 
-      let fullText = joinCellLines(descItems);
-      fullText = fullText.replace(new RegExp(`^${skillNumber}\\.+\\s*`), '').trim();
+      const fullText = extractCellDescription(descItems, skillNumber, trilingualCtx);
 
       if (!fullText || !/[a-zA-Z]{2,}/.test(fullText)) {
         continue;
@@ -595,6 +807,19 @@ export function parseCodeOfPointsPages(pages, overrides = {}) {
   const rawCollected = [];
 
   for (const page of pages) {
+    // Full official FIG CoP PDFs have portrait prose, rules, TOC, and appendix pages.
+    // All element tables are landscape (width > height).
+    if (
+      typeof page.pageWidth === 'number' &&
+      typeof page.pageHeight === 'number' &&
+      page.pageWidth > 0 &&
+      page.pageHeight > 0 &&
+      page.pageWidth <= page.pageHeight
+    ) {
+      stats.skippedPages += 1;
+      continue;
+    }
+
     const coalesced = coalescePageItems(page.items ?? []);
     const ctx = detectPageContext(
       coalesced,
