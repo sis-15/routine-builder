@@ -3,172 +3,185 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>MAG Routine Builder</title>
-    <link rel="stylesheet" href="style.css" />
-    <style>
-      /* Essential Layout Fixes */
-      body {
-        font-family: sans-serif;
-        background-color: #f4f7f6;
-        margin: 0;
-        padding: 20px;
-        display: flex;
-        gap: 20px;
-      }
-      .main-content {
-        flex: 1;
-        max-width: 800px;
-        background: white;
-        padding: 20px;
-        border-radius: 8px;
-        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-      }
-      .sidebar {
-        width: 300px;
-        background: white;
-        padding: 20px;
-        border-radius: 8px;
-        border: 2px solid #3498db;
-        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-        height: fit-content;
-        position: sticky;
-        top: 20px;
-      }
-      .form-group {
-        margin-bottom: 15px;
-      }
-      .skill-box {
-        background: #f9f9f9;
-        padding: 10px;
-        margin-bottom: 10px;
-        border-radius: 4px;
-        border-left: 4px solid #3498db;
-      }
-      .mag-controls {
-        margin-top: 20px;
-        padding: 15px;
-        background: #fff5f5;
-        border-radius: 8px;
-      }
-      .pdf-link {
-        margin-top: 20px;
-        font-size: 0.9em;
-      }
-    </style>
+    <title>MAG &amp; USAG Routine Builder</title>
+    <link rel="stylesheet" href="./styles/main.css" />
   </head>
   <body>
-    <!-- Main Entry Area -->
-    <main class="main-content">
-      <h2>MAG Routine Builder</h2>
-
-      <form id="skill-form">
-        <div class="form-group">
-          <label for="event">Select MAG Event:</label>
-          <select id="event" name="event">
-            <option value="">-- Select Event --</option>
-            <option value="fx">Floor Exercise</option>
-            <option value="ph">Pommel Horse</option>
-            <option value="sr">Still Rings</option>
-            <option value="vt">Vault</option>
-            <option value="pb">Parallel Bars</option>
-            <option value="hb">Horizontal Bar</option>
-          </select>
+    <header class="app-header">
+      <div class="app-header__inner">
+        <div>
+          <h1>MAG Routine Builder</h1>
+          <p class="app-header__subtitle">
+            2025–2028 FIG Code of Points &amp; USAG MDP Start Value Calculator
+          </p>
         </div>
-
-        <div class="form-group">
-          <label for="num-skills">Number of skills:</label>
-          <input type="number" id="num-skills" min="1" max="15" value="10" />
-          <button type="button" id="start-routine-btn" onclick="startRoutine()">
-            Start Routine
-          </button>
-          <label for="gym-level">Select Level:</label>
-          <select id="gym-level" onchange="calculateTotalStartValue()">
-            <option value="10">Level 10 / Elite (Top 8)</option>
-            <option value="9">Level 9 (Top 8)</option>
-            <option value="8">Level 8 (Top 6)</option>
-          </select>
-        </div>
-      </form>
-
-      <div id="skill-routine">
-        <h3>Routine Skills</h3>
-        <div id="skill-boxes">
-          <!-- Skills dynamically loaded here -->
-        </div>
-        <button
-          id="add-skill-btn"
-          type="button"
-          onclick="addNewSkill()"
-          style="margin-top: 10px"
-        >
-          + Add Skill
-        </button>
-      </div>
-
-      <div class="mag-controls">
-        <h4>Bonus & Penalties</h4>
-        <div class="form-group">
-          <label
-            ><input
-              type="checkbox"
-              id="jo-scoring-toggle"
-              onchange="calculateTotalStartValue()"
-            />
-            Enable JO Scoring (Base 10.0)</label
+        <div class="app-header__links no-print">
+          <a
+            class="btn"
+            href="./TrimmedCoP2025-2028.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
           >
+            View MAG CoP PDF
+          </a>
+          <button type="button" id="print-routine-btn" class="btn btn--primary">
+            Print / Save PDF
+          </button>
         </div>
-        <div class="form-group">
-          <label>Connection Bonus (CV): </label>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <main class="panel">
+        <div class="toolbar-grid no-print">
+          <div class="field">
+            <label for="apparatus-select">Apparatus</label>
+            <select id="apparatus-select">
+              <option value="fx">Floor Exercise (FX)</option>
+              <option value="ph">Pommel Horse (PH)</option>
+              <option value="sr">Still Rings (SR)</option>
+              <option value="vt">Vault (VT)</option>
+              <option value="pb">Parallel Bars (PB)</option>
+              <option value="hb">Horizontal Bar (HB)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="level-select">Ruleset / Level</label>
+            <select id="level-select">
+              <option value="mdp-10">USAG MDP Level 10 (Base 10.0)</option>
+              <option value="mdp-9">USAG MDP Level 9 (Base 10.0)</option>
+              <option value="mdp-8">USAG MDP Level 8 (Base 10.0)</option>
+              <option value="fig">FIG / Senior Elite (Base 0.0)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="routine-name">Routine Name</label>
+            <input
+              type="text"
+              id="routine-name"
+              placeholder="e.g. State Meet FX"
+            />
+          </div>
+        </div>
+
+        <div class="persistence-bar no-print">
+          <button type="button" id="save-routine-btn" class="btn btn--primary">
+            Save Routine
+          </button>
+          <select id="saved-routines-select" aria-label="Saved routines">
+            <option value="">-- Saved Routines --</option>
+          </select>
+          <button type="button" id="load-routine-btn" class="btn" disabled>
+            Load
+          </button>
+          <button type="button" id="delete-routine-btn" class="btn" disabled>
+            Delete
+          </button>
+          <button type="button" id="export-json-btn" class="btn">
+            Export JSON
+          </button>
+          <button type="button" id="import-json-btn" class="btn">
+            Import JSON
+          </button>
           <input
-            type="number"
-            id="cv-bonus"
-            step="0.1"
-            value="0.0"
-            onchange="calculateTotalStartValue()"
+            type="file"
+            id="import-file-input"
+            accept=".json,application/json"
+            class="hidden"
           />
         </div>
-        <div class="form-group">
-          <label>Neutral Deductions (ND): </label>
-          <input
-            type="number"
-            id="neutral-deductions"
-            step="0.1"
-            value="0.0"
-            onchange="calculateTotalStartValue()"
-            style="color: red"
-          />
+
+        <div id="status-banner" class="status-banner hidden" role="status"></div>
+
+        <section aria-labelledby="apparatus-title">
+          <div class="section-header">
+            <h2 id="apparatus-title">Floor Exercise (FX)</h2>
+            <div class="section-header__actions no-print">
+              <label for="slot-count-select" class="muted-text">Slots:</label>
+              <select id="slot-count-select" aria-label="Number of skill slots">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8" selected>8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+                <option value="11">11</option>
+                <option value="12">12</option>
+                <option value="13">13</option>
+                <option value="14">14</option>
+                <option value="15">15</option>
+              </select>
+              <button type="button" id="add-skill-btn" class="btn">
+                + Add Skill
+              </button>
+              <button type="button" id="clear-routine-btn" class="btn">
+                Clear
+              </button>
+            </div>
+          </div>
+
+          <div id="routine-rows" class="routine-rows"></div>
+        </section>
+
+        <section class="adjustments-card no-print">
+          <h3>Bonuses &amp; Deductions</h3>
+          <div class="adjustments-grid">
+            <div class="field">
+              <label for="cv-bonus">Connection Bonus (CV)</label>
+              <input
+                type="number"
+                id="cv-bonus"
+                min="0"
+                step="0.1"
+                value="0"
+              />
+            </div>
+
+            <div class="field">
+              <label for="neutral-deductions">Neutral Deductions (ND)</label>
+              <input
+                type="number"
+                id="neutral-deductions"
+                min="0"
+                step="0.1"
+                value="0"
+              />
+            </div>
+
+            <div class="field">
+              <label class="checkbox-field" for="stuck-dismount">
+                <input type="checkbox" id="stuck-dismount" />
+                <span>Stuck Dismount (+0.1)</span>
+              </label>
+              <p id="stick-bonus-note" class="field-note"></p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <aside class="panel scorecard-panel" aria-label="Judge's Scorecard">
+        <div class="scorecard-header">
+          <div>
+            <h2>Judge's Scorecard</h2>
+            <p id="scorecard-subtitle" class="scorecard-subtitle"></p>
+          </div>
         </div>
-      </div>
 
-      <div class="pdf-link">
-        <a href="TrimmedCoP2025-2028.pdf" target="_blank"
-          >📄 View MAG Code of Points (2025-2028)</a
-        >
-      </div>
-    </main>
+        <div id="scorecard-body"></div>
 
-    <!-- The Scorecard Sidebar -->
-    <aside class="sidebar">
-      <h3 style="margin-top: 0; color: #2c3e50">Judge's Scorecard</h3>
-      <hr />
-      <div id="breakdown-list">
-        <p style="color: #999">Start a routine to see breakdown...</p>
-      </div>
-      <hr />
-      <div
-        style="
-          font-size: 1.4em;
-          font-weight: bold;
-          color: #2c3e50;
-          display: flex;
-          justify-content: space-between;
-        "
-      >
-        <span>Total SV:</span>
-        <span id="total-start-value">0.0</span>
-      </div>
-    </aside>
+        <div class="total-sv-bar">
+          <span>Total Start Value</span>
+          <span id="total-start-value">0.0</span>
+        </div>
+      </aside>
+    </div>
 
-    <script src="script.js"></script>
+    <script type="module" src="./src/main.js"></script>
   </body>
 </html>

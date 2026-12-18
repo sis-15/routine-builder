@@ -126,6 +126,19 @@ test('PH/SR/PB/HB scaled dismount EG 4 credit (C=0.3, F=0.5 cap)', () => {
     rulebook
   );
   assert.equal(fRes.egBreakdown[4], 0.5);
+
+  // An EG 4 skill placed in a non-dismount slot does NOT earn EG 4 credit when the dismount is not EG 4
+  const nonEg4Final = findSkill('hb', 'hb-1-2');
+  const misplacedEg4Res = evaluateRoutine(
+    {
+      apparatus: 'hb',
+      rulesetId: 'fig',
+      skills: [hbEg1, hbDismountF, hbEg2, hbEg3, nonEg4Final],
+    },
+    rulebook
+  );
+  assert.equal(misplacedEg4Res.egBreakdown[4], 0);
+  assert.ok(misplacedEg4Res.warnings.some((w) => w.includes('Missing Element Group 4 dismount')));
 });
 
 test('Level differences (mdp-8 vs mdp-9 vs mdp-10 vs fig) on the exact same routine', () => {

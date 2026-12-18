@@ -1,44 +1,77 @@
-# MAG & JO Routine Builder
+# MAG & USAG Routine Builder
 
-This application is a calculation engine designed for Men’s Artistic Gymnastics (MAG) and Junior Olympic (JO) scoring. It applies specific constraints from the FIG Code of Points and USAG Level modifications to automate the determination of a routine's Start Value.
+A Men's Artistic Gymnastics (MAG) and USAG Men's Development Program (MDP) Start Value calculator and routine builder based on the 2025–2028 FIG Code of Points and USAG MDP level rules.
 
-The inspiration for creating this tool was after competing for a few years as a gymnast myself and noticing the steep learning curve for understanding the FIG Code of Points. 
+The inspiration for creating this tool was competing in MAG and noticing the steep learning curve for understanding the FIG Code of Points—helping gymnasts and coaches build, validate, and verify routines without having to look up every table manually.
 
-I wanted this tool to help MAG gymnasts like myself create routines without having to always ask a coach, judge, or someone else that knows the code to verify their routines.
+## Features
 
-## Core Functionality
+- **Multi-Level Rulesets (`fig`, `mdp-10`, `mdp-9`, `mdp-8`):** Evaluates routines across all 6 MAG apparatuses (`fx`, `ph`, `sr`, `vt`, `pb`, `hb`) using a declarative rulebook.
+- **Pure Scoring Engine:**
+  - Exact integer-tenths arithmetic (avoids floating-point drift).
+  - Supports `A`–`J` (`0.1`–`1.0`) Difficulty Values and direct numeric Vault Start Values.
+  - Enforces duplicate skill rejection, max 4 counting skills per Element Group, reserved final dismount slot, and Element Group bonuses computed strictly from counting skills.
+  - Handles FX tiered EG 4 credit, FX multi-salto dismount penalty (`-0.3` for `fig` and `mdp-10`), PH/SR/PB/HB scaled dismount EG 4 credit (`0.5` max), manual CV Bonus, Stick Bonus (`+0.1`), and Neutral Deductions.
+- **Interactive Builder & Scorecard:**
+  - Per-row Element Group filter and live keyword/number/letter search across all normalized skills.
+  - Row reordering, dynamic slot management, and live status pills (`Counting`, `Dismount`, `Dropped: Duplicate`, `Dropped: EG Cap`, `Dropped: Outside Top 8`).
+  - `localStorage` workspace persistence per apparatus, named routine save/load/delete, JSON import/export, and print-ready routine sheet (`Print / Save PDF`).
 
- - **Dynamic Level Scoping:** Automatically adjusts skill caps based on level (e.g., counting the top 10 skills for Level 10, 8 for Level 9, and 6 for Level 8).
- - **Event-Specific Constraints:** Includes specialized logic for Floor Exercise skill caps and a dedicated Vault mode that pulls values directly from a curated database.
- - **Element Group Validation:** Tracks the four required Element Groups and awards a 0.5 bonus for each unique group represented in the counting skills.
- - **Start Value Integration:** Combines Difficulty, Element Group bonuses, Connection Values, and Neutral Deductions into a real-time final score.
+## Architecture
 
-## System Logic and Validation
+```text
+├── index.html                        # App shell (loads src/main.js as ES module)
+├── styles/main.css                   # Responsive layout and @media print styles
+├── data/
+│   ├── skills/{fx,ph,sr,vt,pb,hb}.json  # Normalized 724-skill CoP dataset
+│   └── rulesets/mag-2025-2028.json      # Declarative ruleset & apparatus overrides
+├── src/
+│   ├── main.js                       # Application bootstrap
+│   ├── engine/
+│   │   ├── constants.js              # Apparatuses, letter values, tenths math
+│   │   ├── validators.js             # Rule resolution, input validation, deduplication
+│   │   └── scorer.js                 # Pure evaluateRoutine() scoring engine
+│   ├── state/
+│   │   └── store.js                  # Reactive store, data cache, localStorage & JSON I/O
+│   └── ui/
+│       ├── builderView.js            # Interactive routine editor UI
+│       └── scorecardView.js          # Scorecard breakdown & print trigger
+├── scripts/normalize-skills.mjs      # Migration/validation script from skills/*.json
+├── tests/
+│   ├── scorer.test.mjs               # Scoring engine unit tests
+│   └── store.test.mjs                # Store & persistence tests
+├── skills/                           # Archival raw/extracted CoP source data
+└── TrimmedCoP2025-2028.pdf           # Reference MAG Code of Points PDF
+```
 
- - **Duplicate Skill Detection:** Monitors skill descriptions to identify repeated elements. If a duplicate is detected, the system assigns it a 0.0 value to ensure scoring integrity.
- - **Skill Maximization:** Uses a sorting algorithm to prioritize the highest-value unique skills performed, ensuring the gymnast receives the maximum possible D-score allowed by their level.
- - **Requirement Monitoring:** Flags missing Group IV (Dismount) bonuses and alerts the user if the minimum number of Element Groups has not been met.
- - **Dynamic Re-indexing:** Allows for the addition or removal of skills at any point in the routine while automatically updating sequence numbers and internal IDs to maintain data consistency.
+## Running Locally
 
-## Technical Stack
+Because the app fetches JSON data files from `data/`, serve the repository over a local static HTTP server rather than opening `index.html` via `file://`:
 
- - **Vanilla JavaScript:** Lightweight, dependency-free calculation logic.
- - **JSON-Driven Data:** Compartmentalized skill data for easy updates to the Code of Points.
- - **State Management:** A centralized calculation function that synchronizes the UI scorecard with every user input.
+```bash
+python -m http.server 8000
+```
 
-## Data Processing
+Then open `http://localhost:8000/` in your browser.
 
-**To ensure the accuracy of the underlying data, the skill libraries were generated through a multi-step pipeline:**
+## Running Tests
 
- - **Initial Extraction:** OpenCV was utilized to process the official Code of Points (CoP) PDF documents, identifying and extracting skill tables into a structured format.
- - **JSON Conversion:** The raw extracted data was converted into event-specific JSON files used by the application.
-   
- - **Manual Validation:** All automated output underwent manual verification to ensure skill values, groups, and descriptions align with current technical regulations.
+Requires Node.js (tested on Node 24) with no external npm dependencies:
+
+```bash
+node --test
+```
+
+To regenerate and validate `data/skills/*.json` from the archival `skills/*.json` files:
+
+```bash
+node scripts/normalize-skills.mjs
+```
 
 ### Disclaimer
 
-This project is intended for **educational and research purposes only**. The data provided within the skill libraries was extracted for the purpose of demonstrating technical automation and routine-building logic. 
+This project is intended for **educational and research purposes only**.
 
-*   **Accuracy**: While every effort has been made to ensure data integrity, this tool should not be used as the sole authority for official competition scoring. Always refer to the most recent FIG and USAG publications for final rule interpretations.
-*   **Intellectual Property**: All gymnastics skill descriptions and values are the property of the International Gymnastics Federation (FIG) and respective national governing bodies. This project is not affiliated with, endorsed by, or sponsored by the FIG or USAG.
-*   **Fair Use**: Use of the technical materials within this repository is intended to fall under "fair use" for non-commercial, educational development.
+- **Accuracy**: While every effort has been made to ensure data integrity, this tool should not be used as the sole authority for official competition scoring. Always refer to the most recent FIG and USAG publications for final rule interpretations.
+- **Intellectual Property**: All gymnastics skill descriptions and values are the property of the International Gymnastics Federation (FIG) and respective national governing bodies. This project is not affiliated with, endorsed by, or sponsored by the FIG or USAG.
+- **Fair Use**: Use of the technical materials within this repository is intended to fall under "fair use" for non-commercial, educational development.
