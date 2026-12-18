@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "ph-1-1",
+    "apparatus": "ph",
+    "number": 1,
+    "description": "Scissor forward.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "ph-1-2",
+    "apparatus": "ph",
+    "number": 2,
+    "description": "Scissor forward with travel sideways (also with 1/2t).",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "ph-1-3",
+    "apparatus": "ph",
+    "number": 3,
+    "description": "Scissor fwd. with hop sideways from one end to the other (3/3).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "ph-1-7",
+    "apparatus": "ph",
+    "number": 7,
+    "description": "Scissor forward with 1/2t.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "ph-1-9",
+    "apparatus": "ph",
+    "number": 9,
+    "description": "Double scissor fwd. (1/4t. fwd. a. 1/4t. bwd.) with travel sideways.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "ph-1-8",
+    "apparatus": "ph",
+    "number": 8,
+    "description": "Double scissor fwd. (1/4 t. fwd. a. 1/4 t. bwd.).",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "ph-1-10",
+    "apparatus": "ph",
+    "number": 10,
+    "description": "Double scissor forward sideways from one end to the other (3/3).",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "ph-1-15",
+    "apparatus": "ph",
+    "number": 15,
+    "description": "Double Scissor fwd. with travel sideways through 16.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "ph-1-20",
+    "apparatus": "ph",
+    "number": 20,
+    "description": "Leg cut or undercut bwd. through handstand and lower to support with straddle legs.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "ph-1-22",
+    "apparatus": "ph",
+    "number": 22,
+    "description": "Scissor fwd. with 1/4 t. through handstand on 1 pommel, lower to support with straddle legs on the other arm (with legs changing)",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "ph-1-25",
+    "apparatus": "ph",
+    "number": 25,
+    "description": "Scissor backward.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "ph-1-26",
+    "apparatus": "ph",
+    "number": 26,
+    "description": "Scissor bwd. with travel sideways (also with 1/2 t.).",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "ph-1-27",
+    "apparatus": "ph",
+    "number": 27,
+    "description": "Scissor bwd. with hop sideways from one end to the other (1-2 to 4-5).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "ph-1-31",
+    "apparatus": "ph",
+    "number": 31,
+    "description": "Scissor backward with 1/2 turn.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "ph-1-32",
+    "apparatus": "ph",
+    "number": 32,
+    "description": "Double scissor bwd. (1/4 t. fwd. a. 1/4 t. bwd).",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "ph-1-39",
+    "apparatus": "ph",
+    "number": 39,
+    "description": "Swing bwd. W. 1/4t. through handstand on 1 pommel (also with 1/4 t. after), lower to support with straddle legs (with legs changing)",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "ph-2-1",
+    "apparatus": "ph",
+    "number": 1,
+    "description": "Any circle or flair in side support.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-2",
+    "apparatus": "ph",
+    "number": 2,
+    "description": "Circle in side support outside pommels or between.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-7",
+    "apparatus": "ph",
+    "number": 7,
+    "description": "Circles in cross support frontways on end.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-8",
+    "apparatus": "ph",
+    "number": 8,
+    "description": "Circles in cross support on 1 pommel (from or to 1/4 t. fwd.).",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-13",
+    "apparatus": "ph",
+    "number": 13,
+    "description": "Circles in cross support rearways on end.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-14",
+    "apparatus": "ph",
+    "number": 14,
+    "description": "Circles in cross support between the pommels.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-30",
+    "apparatus": "ph",
+    "number": 30,
+    "description": "Any 1/1 spindle with both pommels between the hands (flair or circle).",
+    "letter": "F",
+    "dv": 0.6,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-25",
+    "apparatus": "ph",
+    "number": 25,
+    "description": "Any 1/4 spindle",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-26",
+    "apparatus": "ph",
+    "number": 26,
+    "description": "Any 1/2 spindle",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-28",
+    "apparatus": "ph",
+    "number": 28,
+    "description": "Any side support pommel between hands 1/1",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-29",
+    "apparatus": "ph",
+    "number": 29,
+    "description": "Any side support 1/1 spindle with hand support to the other side and return (max. 2 flairs or circles)",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-35",
+    "apparatus": "ph",
+    "number": 35,
+    "description": "1/1 spindle W. legs straddle or together on the pommels inside max. 2 circles.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-36",
+    "apparatus": "ph",
+    "number": 36,
+    "description": "Cross support, 1/1 spindle with hands between the pommels max. 2 circles.",
+    "letter": "F",
+    "dv": 0.6,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-38",
+    "apparatus": "ph",
+    "number": 38,
+    "description": "Direct Stöckli. A (DSA) on the pommels or pommel between hands.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-34",
+    "apparatus": "ph",
+    "number": 34,
+    "description": "Any 1/1 spindle within max. 2 circles on the end.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-40",
+    "apparatus": "ph",
+    "number": 40,
+    "description": "Direct Stöckli A (DSA) outside pommels.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-44",
+    "apparatus": "ph",
+    "number": 44,
+    "description": "Direct Stöckli B (DSB).",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-54",
+    "apparatus": "ph",
+    "number": 54,
+    "description": "Reverse Stöckli, DSA or pommel circle straddle through handstand, 3/3 travel (fwd. bwd), 360° turn to flairs.",
+    "letter": "F",
+    "dv": 0.6,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-51",
+    "apparatus": "ph",
+    "number": 51,
+    "description": "Flair or circle through handstand (with or without 1/2 t.) and lower to flair or circle",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-52",
+    "apparatus": "ph",
+    "number": 52,
+    "description": "Flair with hop travel bwd. through handstand and",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-55",
+    "apparatus": "ph",
+    "number": 55,
+    "description": "Double rear (kehr).",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-56",
+    "apparatus": "ph",
+    "number": 56,
+    "description": "Kehr with 270° t. on 1p. (Sohn technique) from cross to side support.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-57",
+    "apparatus": "ph",
+    "number": 57,
+    "description": "Kehr with 270° t. on 1 pommel (Sohn technique) from side to cross support.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-58",
+    "apparatus": "ph",
+    "number": 58,
+    "description": "Kehr with 1/1 turn on 1 pommel.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-62",
+    "apparatus": "ph",
+    "number": 62,
+    "description": "Direct Tramlot.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-68",
+    "apparatus": "ph",
+    "number": 68,
+    "description": "Reverse Stöckli 180° (or 270° from one pommel) turn in one circle.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-69",
+    "apparatus": "ph",
+    "number": 69,
+    "description": "Reverse Stöckli with 270° t. (Bezugo technique) from 2 pommels to cross support on 1 pommel",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-71",
+    "apparatus": "ph",
+    "number": 71,
+    "description": "Reverse Stöckli with 360° t. on 1 pommel.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-73",
+    "apparatus": "ph",
+    "number": 73,
+    "description": "Schwabenflank.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-74",
+    "apparatus": "ph",
+    "number": 74,
+    "description": "Czechkehre on the pommels or pommel between",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-76",
+    "apparatus": "ph",
+    "number": 76,
+    "description": "Czechkehre outside pommels",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-79",
+    "apparatus": "ph",
+    "number": 79,
+    "description": "Wendeswing fwd. with 1/2 t. to support fwd. on the end, from side support using 1 or pommels.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-85",
+    "apparatus": "ph",
+    "number": 85,
+    "description": "Russian wendeswing with 180° or 270°.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-91",
+    "apparatus": "ph",
+    "number": 91,
+    "description": "Russian wendeswing with 360° or 540°.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-92",
+    "apparatus": "ph",
+    "number": 92,
+    "description": "Russian wendeswing with 720° or 900°",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-93",
+    "apparatus": "ph",
+    "number": 93,
+    "description": "Russian wendeswing with 1080° or more.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-97",
+    "apparatus": "ph",
+    "number": 97,
+    "description": "On the leather, Russian wendeswing with 180°, or 270° also with travel.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-103",
+    "apparatus": "ph",
+    "number": 103,
+    "description": "On the leather, Russian wendeswing with 360° or",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-104",
+    "apparatus": "ph",
+    "number": 104,
+    "description": "On the leather, Russian wendeswing with 720° or 900°.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-105",
+    "apparatus": "ph",
+    "number": 105,
+    "description": "On the leather, Russian wendeswing with 1080° 106.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-111",
+    "apparatus": "ph",
+    "number": 111,
+    "description": "Russian wendeswing with 360° or 540° on 1 pommel or between the pommels.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-110",
+    "apparatus": "ph",
+    "number": 110,
+    "description": "Russian wendeswing with 180° or 270° on 1 pommel or between the pommels.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-2-112",
+    "apparatus": "ph",
+    "number": 112,
+    "description": "720° or 900° Russian wendeswing on 1 pommel or 113. 1080° Russian wendeswing or more on 1 114.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "ph-3-1",
+    "apparatus": "ph",
+    "number": 1,
+    "description": "Circles with any travel in side support (1/3) (also with 1/4 t).",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-2",
+    "apparatus": "ph",
+    "number": 2,
+    "description": "Circles with any travel in side support (3/3).",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-3",
+    "apparatus": "ph",
+    "number": 3,
+    "description": "Any travel in side support (3/3), hands between pommels.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-4",
+    "apparatus": "ph",
+    "number": 4,
+    "description": "Any travel in side support (3/3) over both pommels (also with hop).",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-8",
+    "apparatus": "ph",
+    "number": 8,
+    "description": "Circles with any hop travel in side support (1/3)",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-9",
+    "apparatus": "ph",
+    "number": 9,
+    "description": "Circles with any hop travel 2x in side support (3/3).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-11",
+    "apparatus": "ph",
+    "number": 11,
+    "description": "From side support beside the pommel, travel hop over 2 pommels to support fwd on other end (1-1 to 5-5).",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-15",
+    "apparatus": "ph",
+    "number": 15,
+    "description": "All travels with 1/2 spindle in side support.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-17",
+    "apparatus": "ph",
+    "number": 17,
+    "description": "From an end side travel with 2x 1/2 spindle to other end.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-14",
+    "apparatus": "ph",
+    "number": 14,
+    "description": "Travel fwd. or bwd. with 1/4 spindle to side support on 2 pommels.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-22",
+    "apparatus": "ph",
+    "number": 22,
+    "description": "Any travel fwd. 3/3 with 1/2 Spindle from one pommel over the other pommel.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-23",
+    "apparatus": "ph",
+    "number": 23,
+    "description": "Travel 3/3 over both pommels with 1/2 Spindle.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-29",
+    "apparatus": "ph",
+    "number": 29,
+    "description": "Any3/3 travel in flairs with 1/1 Spindle inside 2 circles.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-32",
+    "apparatus": "ph",
+    "number": 32,
+    "description": "Travel fwd. in cross support (1/2 or 2/3).",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-33",
+    "apparatus": "ph",
+    "number": 33,
+    "description": "Travel fwd. in cross support with support on leather, pommel, pommel, leather (3/3)(1-2-4-5).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-34",
+    "apparatus": "ph",
+    "number": 34,
+    "description": "Any other travel fwd. in cross support to other end(3/3).",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-40",
+    "apparatus": "ph",
+    "number": 40,
+    "description": "Any other travel bwd. in cross support to other end (3/3).",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-35",
+    "apparatus": "ph",
+    "number": 35,
+    "description": "Travel forward in cross support over both pommels (also with hop).",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-41",
+    "apparatus": "ph",
+    "number": 41,
+    "description": "Travel backward in cross support over both pommels (also with hop).",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-37",
+    "apparatus": "ph",
+    "number": 37,
+    "description": "Travel bwd. in cross support from one horse part or pommel to another (1/3).",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-38",
+    "apparatus": "ph",
+    "number": 38,
+    "description": "Travel bwd. in cross support (1/2 or 2/3).",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-39",
+    "apparatus": "ph",
+    "number": 39,
+    "description": "Travel bwd. in cross sup with support on leather, pommel, pommel, leather (3/3) (5-4-2-1).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-46",
+    "apparatus": "ph",
+    "number": 46,
+    "description": "Kehre fwd., reverse Stöckli, kehre fwd.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-52",
+    "apparatus": "ph",
+    "number": 52,
+    "description": "Kehre bwd., kehre fwd., kehre bwd.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-57",
+    "apparatus": "ph",
+    "number": 57,
+    "description": "From support on 1 pommel, Russian wendeswing fwd. to other end without support on or between the pommels (side to side support, side to cross support).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-58",
+    "apparatus": "ph",
+    "number": 58,
+    "description": "From support on end, Russian wendeswing fwd. to other end without support on or between the pommels (side to side, side to cross, cross to side, cross to cross).",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-59",
+    "apparatus": "ph",
+    "number": 59,
+    "description": "On the leather, from cross support, Russian wendeswing with 360° or more-over both pommels.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-64",
+    "apparatus": "ph",
+    "number": 64,
+    "description": "From support 1-2, 3/3 travel in Russian type wendeswing with 630° or more turning.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-65",
+    "apparatus": "ph",
+    "number": 65,
+    "description": "Any 3/3 travel in Russian type wendeswing with 720° or more turning W. two hands between pommels",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-70",
+    "apparatus": "ph",
+    "number": 70,
+    "description": "Any Russian wendeswing with 360° t. and 3/3 travel.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-73",
+    "apparatus": "ph",
+    "number": 73,
+    "description": "Reverse Stöckli from cross support on end to the far pommel",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-3-76",
+    "apparatus": "ph",
+    "number": 76,
+    "description": "Reverse Stöckli from cross support on one end to the other",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "ph-4-1",
+    "apparatus": "ph",
+    "number": 1,
+    "description": "Wende from circle (also from Russian wendeswing 180° or 270°)",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "ph-4-2",
+    "apparatus": "ph",
+    "number": 2,
+    "description": "Chaguinian to wende.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "ph-4-4",
+    "apparatus": "ph",
+    "number": 4,
+    "description": "From side support on end, circle or flair to handstand",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "ph-4-5",
+    "apparatus": "ph",
+    "number": 5,
+    "description": "DSA to handstand 3/3 with 450° or more turn.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "ph-4-7",
+    "apparatus": "ph",
+    "number": 7,
+    "description": "On the end, Russian wendeswing with 360° or 540°",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "ph-4-8",
+    "apparatus": "ph",
+    "number": 8,
+    "description": "On the end, Russian wendeswing with 720° or 900°",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "ph-4-9",
+    "apparatus": "ph",
+    "number": 9,
+    "description": "On the end, Russian wendeswing with 1080° or more.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "ph-4-10",
+    "apparatus": "ph",
+    "number": 10,
+    "description": "From pommels, circle with 1/4 turn to Russian",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "ph-4-16",
+    "apparatus": "ph",
+    "number": 16,
+    "description": "DSA with hop bwd. through handstand on other end.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "ph-4-22",
+    "apparatus": "ph",
+    "number": 22,
+    "description": "180° Russian from one end of the horse to the other end through handstand to dismount",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "ph-4-13",
+    "apparatus": "ph",
+    "number": 13,
+    "description": "From side support wendeswing fwd. with 1/2 t. to support followed by wende.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "ph-4-15",
+    "apparatus": "ph",
+    "number": 15,
+    "description": "DSA, reverse Stöckli or circle on one pommel through handstand.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "ph-4-21",
+    "apparatus": "ph",
+    "number": 21,
+    "description": "Circle or flair with hop travel bwd. through handstand.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "ph-4-20",
+    "apparatus": "ph",
+    "number": 20,
+    "description": "Circle or flair through handstand (also with 3/4 t. with or without travel).",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 4,
+    "tags": []
+  }
+]

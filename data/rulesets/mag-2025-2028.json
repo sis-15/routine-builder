@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "mag-2025-2028",
+  "name": "FIG & USAG MAG Code of Points (2025-2028)",
+  "apparatuses": ["fx", "ph", "sr", "vt", "pb", "hb"],
+  "rulesets": {
+    "fig": {
+      "id": "fig",
+      "name": "FIG / Senior Elite",
+      "baseScore": 0.0,
+      "defaults": {
+        "singleSkillDirect": false,
+        "countingSkills": 8,
+        "reserveDismountSlot": true,
+        "maxPerElementGroup": 4,
+        "stickBonus": {
+          "enabled": true,
+          "credit": 0.1,
+          "minDismountDv": 0.3
+        },
+        "egCredit": {
+          "1": { "type": "flat", "credit": 0.5 },
+          "2": { "type": "tiered", "thresholdDv": 0.4, "aboveCredit": 0.5, "belowCredit": 0.3 },
+          "3": { "type": "tiered", "thresholdDv": 0.4, "aboveCredit": 0.5, "belowCredit": 0.3 },
+          "4": { "type": "dismountScaled", "maxCredit": 0.5 }
+        },
+        "dismountRequirement": null
+      },
+      "apparatusOverrides": {
+        "fx": {
+          "egCredit": {
+            "4": { "type": "tiered", "thresholdDv": 0.4, "aboveCredit": 0.5, "belowCredit": 0.3 }
+          },
+          "dismountRequirement": {
+            "requiredTag": "multi_salto",
+            "penalty": 0.3,
+            "reason": "FX dismount lacks a double or triple salto"
+          }
+        },
+        "ph": {
+          "stickBonus": {
+            "enabled": false,
+            "credit": 0.1,
+            "minDismountDv": 0.3
+          }
+        },
+        "vt": {
+          "singleSkillDirect": true,
+          "countingSkills": 1,
+          "reserveDismountSlot": false,
+          "maxPerElementGroup": null,
+          "egCredit": {},
+          "stickBonus": {
+            "enabled": false,
+            "credit": 0.1,
+            "minDismountDv": 0.3
+          }
+        }
+      }
+    },
+    "mdp-10": {
+      "id": "mdp-10",
+      "name": "USAG MDP Level 10",
+      "baseScore": 10.0,
+      "defaults": {
+        "singleSkillDirect": false,
+        "countingSkills": 8,
+        "reserveDismountSlot": true,
+        "maxPerElementGroup": 4,
+        "stickBonus": {
+          "enabled": true,
+          "credit": 0.1,
+          "minDismountDv": 0.3
+        },
+        "egCredit": {
+          "1": { "type": "flat", "credit": 0.5 },
+          "2": { "type": "tiered", "thresholdDv": 0.4, "aboveCredit": 0.5, "belowCredit": 0.3 },
+          "3": { "type": "tiered", "thresholdDv": 0.4, "aboveCredit": 0.5, "belowCredit": 0.3 },
+          "4": { "type": "dismountScaled", "maxCredit": 0.5 }
+        },
+        "dismountRequirement": null
+      },
+      "apparatusOverrides": {
+        "fx": {
+          "egCredit": {
+            "4": { "type": "tiered", "thresholdDv": 0.4, "aboveCredit": 0.5, "belowCredit": 0.3 }
+          },
+          "dismountRequirement": {
+            "requiredTag": "multi_salto",
+            "penalty": 0.3,
+            "reason": "FX dismount lacks a double or triple salto"
+          }
+        },
+        "vt": {
+          "singleSkillDirect": true,
+          "countingSkills": 1,
+          "reserveDismountSlot": false,
+          "maxPerElementGroup": null,
+          "egCredit": {},
+          "stickBonus": {
+            "enabled": false,
+            "credit": 0.1,
+            "minDismountDv": 0.3
+          }
+        }
+      }
+    },
+    "mdp-9": {
+      "id": "mdp-9",
+      "name": "USAG MDP Level 9",
+      "baseScore": 10.0,
+      "defaults": {
+        "singleSkillDirect": false,
+        "countingSkills": 8,
+        "reserveDismountSlot": true,
+        "maxPerElementGroup": 4,
+        "stickBonus": {
+          "enabled": true,
+          "credit": 0.1,
+          "minDismountDv": 0.3
+        },
+        "egCredit": {
+          "1": { "type": "flat", "credit": 0.5 },
+          "2": { "type": "tiered", "thresholdDv": 0.3, "aboveCredit": 0.5, "belowCredit": 0.3 },
+          "3": { "type": "tiered", "thresholdDv": 0.3, "aboveCredit": 0.5, "belowCredit": 0.3 },
+          "4": { "type": "dismountScaled", "maxCredit": 0.5 }
+        },
+        "dismountRequirement": null
+      },
+      "apparatusOverrides": {
+        "fx": {
+          "egCredit": {
+            "4": { "type": "tiered", "thresholdDv": 0.3, "aboveCredit": 0.5, "belowCredit": 0.3 }
+          }
+        },
+        "vt": {
+          "singleSkillDirect": true,
+          "countingSkills": 1,
+          "reserveDismountSlot": false,
+          "maxPerElementGroup": null,
+          "egCredit": {},
+          "stickBonus": {
+            "enabled": false,
+            "credit": 0.1,
+            "minDismountDv": 0.3
+          }
+        }
+      }
+    },
+    "mdp-8": {
+      "id": "mdp-8",
+      "name": "USAG MDP Level 8",
+      "baseScore": 10.0,
+      "defaults": {
+        "singleSkillDirect": false,
+        "countingSkills": 8,
+        "reserveDismountSlot": true,
+        "maxPerElementGroup": 4,
+        "stickBonus": {
+          "enabled": true,
+          "credit": 0.1,
+          "minDismountDv": 0.3
+        },
+        "egCredit": {
+          "1": { "type": "flat", "credit": 0.5 },
+          "2": { "type": "tiered", "thresholdDv": 0.1, "aboveCredit": 0.5, "belowCredit": 0.5 },
+          "3": { "type": "tiered", "thresholdDv": 0.1, "aboveCredit": 0.5, "belowCredit": 0.5 },
+          "4": { "type": "dismountScaled", "maxCredit": 0.5 }
+        },
+        "dismountRequirement": null
+      },
+      "apparatusOverrides": {
+        "fx": {
+          "egCredit": {
+            "4": { "type": "tiered", "thresholdDv": 0.1, "aboveCredit": 0.5, "belowCredit": 0.5 }
+          }
+        },
+        "vt": {
+          "singleSkillDirect": true,
+          "countingSkills": 1,
+          "reserveDismountSlot": false,
+          "maxPerElementGroup": null,
+          "egCredit": {},
+          "stickBonus": {
+            "enabled": false,
+            "credit": 0.1,
+            "minDismountDv": 0.3
+          }
+        }
+      }
+    }
+  }
+}

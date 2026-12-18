@@ -1,0 +1,1282 @@
+[
+  {
+    "id": "hb-1-1",
+    "apparatus": "hb",
+    "number": 1,
+    "description": "Back uprise to handstand.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-2",
+    "apparatus": "hb",
+    "number": 2,
+    "description": "Back uprise to hdst. with 1/1 turn also to mixt.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-7",
+    "apparatus": "hb",
+    "number": 7,
+    "description": "Back uprise to handstand with 1/2 turn.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-8",
+    "apparatus": "hb",
+    "number": 8,
+    "description": "Swing bwd. and pirouette to hang.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-9",
+    "apparatus": "hb",
+    "number": 9,
+    "description": "Swing bwd. and pirouette to support.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-13",
+    "apparatus": "hb",
+    "number": 13,
+    "description": "Giant swing fwd.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-14",
+    "apparatus": "hb",
+    "number": 14,
+    "description": "Giant swing fwd.with 1/1turn in mixtgrip.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-15",
+    "apparatus": "hb",
+    "number": 15,
+    "description": "Giantswingfwd. with 1/1 turn in double elgrip",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-19",
+    "apparatus": "hb",
+    "number": 19,
+    "description": "Giant swing fwd. with 1/2 t. thr. hdst.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-20",
+    "apparatus": "hb",
+    "number": 20,
+    "description": "Flying giant swing fwd. or with 1/2 turn.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-21",
+    "apparatus": "hb",
+    "number": 21,
+    "description": "Flying giant swing fwd. with 1/1 t.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-26",
+    "apparatus": "hb",
+    "number": 26,
+    "description": "Giant swing fwd. with one arm in ungr.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-27",
+    "apparatus": "hb",
+    "number": 27,
+    "description": "On one arm, giant swing fwd. W. 1/1t. to el-grip and 1/1 t.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-31",
+    "apparatus": "hb",
+    "number": 31,
+    "description": "Giant swing bwd.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-37",
+    "apparatus": "hb",
+    "number": 37,
+    "description": "Giant swing bwd. with 1/2 turn.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-43",
+    "apparatus": "hb",
+    "number": 43,
+    "description": "Giant swing bwd. with hop to undergrip.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-44",
+    "apparatus": "hb",
+    "number": 44,
+    "description": "Flying giant swing bwd.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-45",
+    "apparatus": "hb",
+    "number": 45,
+    "description": "Flying giant swing bwd. with 1/1t.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-50",
+    "apparatus": "hb",
+    "number": 50,
+    "description": "Giant swing bwd. with hop 1/2 t. to el-grip.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-51",
+    "apparatus": "hb",
+    "number": 51,
+    "description": "Giant swing bwd. with hop 3/2t. to undergrip, mixed el-grip.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-52",
+    "apparatus": "hb",
+    "number": 52,
+    "description": "Giant swing bwd. with hop 3/2 t. to double el-grip 53.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-56",
+    "apparatus": "hb",
+    "number": 56,
+    "description": "Giant swing bwd. with 1/2 t. to el-grip.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-62",
+    "apparatus": "hb",
+    "number": 62,
+    "description": "Long swing fwd. with hop to el-grip.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-68",
+    "apparatus": "hb",
+    "number": 68,
+    "description": "El-grip giant swing.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-69",
+    "apparatus": "hb",
+    "number": 69,
+    "description": "Giant swing rearways fwd. (Russian giant).",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-70",
+    "apparatus": "hb",
+    "number": 70,
+    "description": "Giant swing rw. bwd. (Czech giant swing).",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-1-75",
+    "apparatus": "hb",
+    "number": 75,
+    "description": "El-grip giant",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 1,
+    "tags": []
+  },
+  {
+    "id": "hb-2-2",
+    "apparatus": "hb",
+    "number": 2,
+    "description": "Back uprise and straddle over to hang rw.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-3",
+    "apparatus": "hb",
+    "number": 3,
+    "description": "Back uprise and strad. hecht with 1/2t. to hang.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-9",
+    "apparatus": "hb",
+    "number": 9,
+    "description": "Markelov str. with legs together .also with 1/2 t.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-15",
+    "apparatus": "hb",
+    "number": 15,
+    "description": "Swing fwd. and vault bwd. strad. to hang, also with 1/2 t.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-6",
+    "apparatus": "hb",
+    "number": 6,
+    "description": "Back uprise and hecht straight with 3/2t. to hang.",
+    "letter": "G",
+    "dv": 0.7,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-18",
+    "apparatus": "hb",
+    "number": 18,
+    "description": "Tkatchev straight with 1/1t.",
+    "letter": "G",
+    "dv": 0.7,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-16",
+    "apparatus": "hb",
+    "number": 16,
+    "description": "Tkatchev straight, also with 1/2t. to mix el-grip into back uprise to hdst.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-21",
+    "apparatus": "hb",
+    "number": 21,
+    "description": "Swing fwd. and vault bwd. piked to hang, also with 1/2 t.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-23",
+    "apparatus": "hb",
+    "number": 23,
+    "description": "Tkatchev straddled 1/2 t. to double el-grip.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-26",
+    "apparatus": "hb",
+    "number": 26,
+    "description": "Back uprise and piked vault with 1/2 t. to hang.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-28",
+    "apparatus": "hb",
+    "number": 28,
+    "description": "Stalder or free hip circle bwd to Tkatchev",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-29",
+    "apparatus": "hb",
+    "number": 29,
+    "description": "Piatti straight. also with 1/2t. to mix el-grip into straddle, also with 1/2 t. back uprise to hdst.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-32",
+    "apparatus": "hb",
+    "number": 32,
+    "description": "Back uprise and rear vault with 1/4 t. to hang.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-34",
+    "apparatus": "hb",
+    "number": 34,
+    "description": "Piatti piked.also W. .1/2t.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-36",
+    "apparatus": "hb",
+    "number": 36,
+    "description": "Piatti straight with 1/1 turn.",
+    "letter": "H",
+    "dv": 0.8,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-42",
+    "apparatus": "hb",
+    "number": 42,
+    "description": "Salto fwd. straight with 1/1 t. also from el grip",
+    "letter": "G",
+    "dv": 0.7,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-39",
+    "apparatus": "hb",
+    "number": 39,
+    "description": "Swing bwd. And salto fwd t. or strad. to hg. Also from el-grip.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-40",
+    "apparatus": "hb",
+    "number": 40,
+    "description": "Swing bwd. and salto fwd. p. to hg. also from el-grip.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-41",
+    "apparatus": "hb",
+    "number": 41,
+    "description": "Salto fwd. straight, also from el-grip.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-48",
+    "apparatus": "hb",
+    "number": 48,
+    "description": "Salto fwd. straight with 2/1 also from el grip.",
+    "letter": "H",
+    "dv": 0.8,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-51",
+    "apparatus": "hb",
+    "number": 51,
+    "description": "Czech giant and vault bwd. strad. to hang.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-57",
+    "apparatus": "hb",
+    "number": 57,
+    "description": "Swing fwd. 1/2t. to salto fwd. strad. to hang.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-52",
+    "apparatus": "hb",
+    "number": 52,
+    "description": "Swing fwd. and counter salto fwd. straddled to hang.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-58",
+    "apparatus": "hb",
+    "number": 58,
+    "description": "Swing fwd. and salto bwd. piked W. 1/2 t. to hang.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-60",
+    "apparatus": "hb",
+    "number": 60,
+    "description": "Swing fwd. and salto bwd. W. 3/2t. to hang.",
+    "letter": "G",
+    "dv": 0.7,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-65",
+    "apparatus": "hb",
+    "number": 65,
+    "description": "Saltofwd, tuck over the bar, alsofromel-grip.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-66",
+    "apparatus": "hb",
+    "number": 66,
+    "description": "Gaylord with 1/2t.",
+    "letter": "G",
+    "dv": 0.7,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-72",
+    "apparatus": "hb",
+    "number": 72,
+    "description": "Gaylord with 1/1t.",
+    "letter": "H",
+    "dv": 0.8,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-78",
+    "apparatus": "hb",
+    "number": 78,
+    "description": "Gaylord piked.",
+    "letter": "F",
+    "dv": 0.6,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-82",
+    "apparatus": "hb",
+    "number": 82,
+    "description": "Salto bwd. 1/2 t. tucked over the bar.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-88",
+    "apparatus": "hb",
+    "number": 88,
+    "description": "Double salto bwd. t. over the bar.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-84",
+    "apparatus": "hb",
+    "number": 84,
+    "description": "Pegan piked.",
+    "letter": "H",
+    "dv": 0.8,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-83",
+    "apparatus": "hb",
+    "number": 83,
+    "description": "Salto bwd. 1/2 t. piked over the bar.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-89",
+    "apparatus": "hb",
+    "number": 89,
+    "description": "Kovacs with 1/1 t.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-90",
+    "apparatus": "hb",
+    "number": 90,
+    "description": "Kovacs with 2/1t.",
+    "letter": "H",
+    "dv": 0.8,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-95",
+    "apparatus": "hb",
+    "number": 95,
+    "description": "Kovacs piked or straight.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-96",
+    "apparatus": "hb",
+    "number": 96,
+    "description": "Kovacs straight or piked with 1/1 turn.",
+    "letter": "G",
+    "dv": 0.7,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-102",
+    "apparatus": "hb",
+    "number": 102,
+    "description": "Kovacs straight with 2/1 turn.",
+    "letter": "I",
+    "dv": 0.9,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-2-108",
+    "apparatus": "hb",
+    "number": 108,
+    "description": "Kovacs with 3/2 t. to mix grip.",
+    "letter": "G",
+    "dv": 0.7,
+    "elementGroup": 2,
+    "tags": []
+  },
+  {
+    "id": "hb-3-1",
+    "apparatus": "hb",
+    "number": 1,
+    "description": "Kip to hdst. or from mixed grip to hdst",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-8",
+    "apparatus": "hb",
+    "number": 8,
+    "description": "From hdst., free hip circle fwd. thr. hdst.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-13",
+    "apparatus": "hb",
+    "number": 13,
+    "description": "From hang or from support, free hip circle",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-25",
+    "apparatus": "hb",
+    "number": 25,
+    "description": "From hang or from support, free hip circle hop to handstand.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-32",
+    "apparatus": "hb",
+    "number": 32,
+    "description": "Free circle fwd. straddled thr. hdst.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-33",
+    "apparatus": "hb",
+    "number": 33,
+    "description": "Free circle fwd. legs together thr. hdst.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-38",
+    "apparatus": "hb",
+    "number": 38,
+    "description": "Free circle bwd. straddle thr. hdst.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-40",
+    "apparatus": "hb",
+    "number": 40,
+    "description": "Stalder with hop 3/2 turn through hdst. in mix el-grip.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-41",
+    "apparatus": "hb",
+    "number": 41,
+    "description": "Stalder with hop 3/2 turn through hdst. in el-grip.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-45",
+    "apparatus": "hb",
+    "number": 45,
+    "description": "Stalder legs together thr. hdst.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-56",
+    "apparatus": "hb",
+    "number": 56,
+    "description": "Stalden with hop through hdst.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-57",
+    "apparatus": "hb",
+    "number": 57,
+    "description": "Stalder legs together with hop through hdst.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-63",
+    "apparatus": "hb",
+    "number": 63,
+    "description": "Stoop circle rearward fwd. through hdst.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-64",
+    "apparatus": "hb",
+    "number": 64,
+    "description": "Adler with 1/2 t. through hdst. in ovgr.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-65",
+    "apparatus": "hb",
+    "number": 65,
+    "description": "Adler and 1/1 t. through hdst. in ungr.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-70",
+    "apparatus": "hb",
+    "number": 70,
+    "description": "Adler hop to hdst. in ungr. or ovgr. or mixed grip",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-76",
+    "apparatus": "hb",
+    "number": 76,
+    "description": "Adler and 1/1 t. thr. hdst. in mixed grip, also with hop",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-81",
+    "apparatus": "hb",
+    "number": 81,
+    "description": "Stoop in and free back toss to dorsal hang",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-79",
+    "apparatus": "hb",
+    "number": 79,
+    "description": "Back toss to dorsal hang.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-80",
+    "apparatus": "hb",
+    "number": 80,
+    "description": "From dorsal hang, uprise fwd. to support rw.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-87",
+    "apparatus": "hb",
+    "number": 87,
+    "description": "Steineman uprise W. stoop or to hdst.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-92",
+    "apparatus": "hb",
+    "number": 92,
+    "description": "Steineman uprise W. flank bwd. to sup. or hang.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-99",
+    "apparatus": "hb",
+    "number": 99,
+    "description": "Endo in el-grip thr. hdst.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-100",
+    "apparatus": "hb",
+    "number": 100,
+    "description": "Endo legs together in el-grip thr. hdst.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-103",
+    "apparatus": "hb",
+    "number": 103,
+    "description": "Stoop circle fwd. to straddle cut to hang or sup.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-104",
+    "apparatus": "hb",
+    "number": 104,
+    "description": "Stoop circle fwd. to straddle cut through hdst.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-105",
+    "apparatus": "hb",
+    "number": 105,
+    "description": "Stoop circle fwd. to straddle cut with 1/2 t.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-106",
+    "apparatus": "hb",
+    "number": 106,
+    "description": "Carballo with 1/2 turn to mixed el-grip.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-3-107",
+    "apparatus": "hb",
+    "number": 107,
+    "description": "Quintero to el-grip.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 3,
+    "tags": []
+  },
+  {
+    "id": "hb-4-1",
+    "apparatus": "hb",
+    "number": 1,
+    "description": "Salto fwd. piked or straight, also with 1/2 t.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-2",
+    "apparatus": "hb",
+    "number": 2,
+    "description": "Salto fwd. str. with 1/1 or 3/2t.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-3",
+    "apparatus": "hb",
+    "number": 3,
+    "description": "Salto fwd. str. with 2/1 or 5/2 t.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-9",
+    "apparatus": "hb",
+    "number": 9,
+    "description": "Double salto fwd. t. or p.or with 1/2 turn.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-6",
+    "apparatus": "hb",
+    "number": 6,
+    "description": "Triple salto fwd. t. or with 1/2t.",
+    "letter": "G",
+    "dv": 0.7,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-10",
+    "apparatus": "hb",
+    "number": 10,
+    "description": "Double salto fwd. t. or p. with 1/1 or 3/2 t.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-11",
+    "apparatus": "hb",
+    "number": 11,
+    "description": "Double salto fwd. t. or p. with 2/1 or 5/2",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-17",
+    "apparatus": "hb",
+    "number": 17,
+    "description": "Double salto fwd. str. with 1/1 or 3/2t.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-16",
+    "apparatus": "hb",
+    "number": 16,
+    "description": "Double salto fwd. str. or with 1/2 t. or over the bar",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-21",
+    "apparatus": "hb",
+    "number": 21,
+    "description": "Double salto fwd. t. or p. or with 1/2 turn over the bar.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-22",
+    "apparatus": "hb",
+    "number": 22,
+    "description": "Dbl. salto fwd. t. or p. W. 1/1 or 3/2 t. over the bar.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-25",
+    "apparatus": "hb",
+    "number": 25,
+    "description": "Salto bwd. piked or str. also with 1/2 or 1/1t.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-26",
+    "apparatus": "hb",
+    "number": 26,
+    "description": "Salto bwd. str. with 3/2 or 2/1t.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-32",
+    "apparatus": "hb",
+    "number": 32,
+    "description": "Double salto bwd. tuck or pike.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-27",
+    "apparatus": "hb",
+    "number": 27,
+    "description": "Salto bwd. str. with 5/2 or 3/1 t.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-33",
+    "apparatus": "hb",
+    "number": 33,
+    "description": "Double salto bwd. t. with 1/1t.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-34",
+    "apparatus": "hb",
+    "number": 34,
+    "description": "Double salto bwd. t. with 2/1 t.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-39",
+    "apparatus": "hb",
+    "number": 39,
+    "description": "Double salto bwd. str.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-40",
+    "apparatus": "hb",
+    "number": 40,
+    "description": "Double salto bwd. str. with 1/1 t.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-41",
+    "apparatus": "hb",
+    "number": 41,
+    "description": "Double salto bwd. str. with 2/1 t.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-42",
+    "apparatus": "hb",
+    "number": 42,
+    "description": "Double salto bwd. str. with 3/1t.",
+    "letter": "F",
+    "dv": 0.6,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-48",
+    "apparatus": "hb",
+    "number": 48,
+    "description": "Triple salto bwd. t. or over the bar.",
+    "letter": "F",
+    "dv": 0.6,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-52",
+    "apparatus": "hb",
+    "number": 52,
+    "description": "Double salto bwd. t. with 2/1 t. over the bar",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-54",
+    "apparatus": "hb",
+    "number": 54,
+    "description": "Triple salto bwd. p.",
+    "letter": "G",
+    "dv": 0.7,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-50",
+    "apparatus": "hb",
+    "number": 50,
+    "description": "Double salto bwd. t. over the bar.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-51",
+    "apparatus": "hb",
+    "number": 51,
+    "description": "Doble salto bwd. t. with 1/1 t. over the bar.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-60",
+    "apparatus": "hb",
+    "number": 60,
+    "description": "Triple salto bwd. t. with 1/1t.",
+    "letter": "G",
+    "dv": 0.7,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-57",
+    "apparatus": "hb",
+    "number": 57,
+    "description": "Double salto bwd. str over the bar.",
+    "letter": "C",
+    "dv": 0.3,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-58",
+    "apparatus": "hb",
+    "number": 58,
+    "description": "Double salto bwd. str. W. 1/1 t. over the bar.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-59",
+    "apparatus": "hb",
+    "number": 59,
+    "description": "Double salto bwd str. W. 3/2 or 2/1 turn over the bar.",
+    "letter": "E",
+    "dv": 0.5,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-62",
+    "apparatus": "hb",
+    "number": 62,
+    "description": "Hecht w. 1/1 or 3/2 t.",
+    "letter": "B",
+    "dv": 0.2,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-64",
+    "apparatus": "hb",
+    "number": 64,
+    "description": "Hecht W. 2/1 t.",
+    "letter": "D",
+    "dv": 0.4,
+    "elementGroup": 4,
+    "tags": []
+  },
+  {
+    "id": "hb-4-61",
+    "apparatus": "hb",
+    "number": 61,
+    "description": "Hecht strad., hecht or hechtw. 1/2 t.",
+    "letter": "A",
+    "dv": 0.1,
+    "elementGroup": 4,
+    "tags": []
+  }
+]
